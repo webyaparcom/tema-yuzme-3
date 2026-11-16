@@ -1,0 +1,83 @@
+{
+  "header": [
+    "k8db01",
+    "88z5bl"
+  ],
+  "body": [
+    "s1hdd3",
+    "bh06fz",
+    "6i9e7t",
+    "xqbidi",
+    "xbttad",
+    "fssjwc"
+  ],
+  "footer": [
+    "64jxkr",
+    "igttja"
+  ],
+  "headerdefault": [
+    "k8db01",
+    "88z5bl"
+  ],
+  "bodydefault": [],
+  "footerdefault": [
+    "64jxkr",
+    "igttja"
+  ],
+  "headtop": "",
+  "headbottom": "<style id=\"wy-demo-bandi-menu\">#header>header[class*=\"-m10\"]:not([class*=\"-akista\"]){top:var(--mx-demo-bandi-h,0px)}</style>",
+  "colors": {
+    "lite": [
+      {
+        "name": "--color1--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--color2--",
+        "value": "#FBEFEE"
+      },
+      {
+        "name": "--bg--",
+        "value": "#FBF6EC"
+      },
+      {
+        "name": "--text--",
+        "value": "#10202E"
+      },
+      {
+        "name": "--button--",
+        "value": "#CC3A2C"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#FFFFFF"
+      }
+    ],
+    "dark": [
+      {
+        "name": "--color1--",
+        "value": "#161A21"
+      },
+      {
+        "name": "--color2--",
+        "value": "#1B2029"
+      },
+      {
+        "name": "--bg--",
+        "value": "#0E1116"
+      },
+      {
+        "name": "--text--",
+        "value": "#F0EEEA"
+      },
+      {
+        "name": "--button--",
+        "value": "#D3564A"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#0E1116"
+      }
+    ]
+  }
+}
