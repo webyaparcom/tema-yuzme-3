@@ -1,0 +1,114 @@
+{
+  "data": [
+    {
+      "id": "yl0rxk4hfu",
+      "name": {
+        "tr": "Program",
+        "en": "Timetable",
+        "ar": "الجدول"
+      },
+      "description": {
+        "tr": "Gün × saat ders tablosu ve seviye merdiveni.",
+        "en": "Day-by-time timetable and level ladder.",
+        "ar": "جدول الأيام والساعات وسلّم المستويات."
+      },
+      "path": "hizmetler",
+      "icon": "calendar_month",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "bh06fz",
+          "6i9e7t"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "name": {
+        "tr": "Kulüp",
+        "en": "Club",
+        "ar": "النادي"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 1,
+      "icon": "info",
+      "desing": {
+        "header": [],
+        "body": [
+          "xbttad",
+          "fssjwc",
+          "s1hdd3"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Kulvar kuralları ve eğitmenler (kurgusal).",
+        "en": "Lane rules and coaches (fictional).",
+        "ar": "قواعد المسار والمدربون (افتراضي)."
+      }
+    },
+    {
+      "id": "j0ksbed66c",
+      "name": {
+        "tr": "Ücretler",
+        "en": "Fees",
+        "ar": "الرسوم"
+      },
+      "description": {
+        "tr": "Tek seans, kart ve abonelik biletleri; fiyatlar kurgusal.",
+        "en": "Single-session, card and membership tickets; prices are fictional.",
+        "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية."
+      },
+      "path": "teklif-al",
+      "icon": "confirmation_number",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "xqbidi",
+          "6i9e7t"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 3,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "rq2j01",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Adres, telefon ve çalışma saatleri.",
+        "en": "Address, phone and opening hours.",
+        "ar": "العنوان والهاتف وساعات العمل."
+      }
+    }
+  ],
+  "desc": []
+}

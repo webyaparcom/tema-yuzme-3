@@ -1,0 +1,48 @@
+{
+  "name": {
+    "tr": "Kulüp",
+    "en": "Club",
+    "ar": "النادي"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 1,
+  "icon": "info",
+  "desing": {
+    "header": [],
+    "body": [
+      "xbttad",
+      "fssjwc",
+      "s1hdd3"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Kulvar kuralları ve eğitmenler (kurgusal).",
+    "en": "Lane rules and coaches (fictional).",
+    "ar": "قواعد المسار والمدربون (افتراضي)."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Kulüp",
+    "en": "Club",
+    "ar": "النادي"
+  },
+  "keyword": {
+    "tr": "hakkımızda",
+    "en": "about",
+    "ar": "من نحن"
+  },
+  "text": {},
+  "update": "2026-11-16T20:30:14.489Z",
+  "date": "2026-10-30"
+}

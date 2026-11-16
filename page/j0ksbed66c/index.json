@@ -1,0 +1,40 @@
+{
+  "id": "j0ksbed66c",
+  "name": {
+    "tr": "Ücretler",
+    "en": "Fees",
+    "ar": "الرسوم"
+  },
+  "description": {
+    "tr": "Tek seans, kart ve abonelik biletleri; fiyatlar kurgusal.",
+    "en": "Single-session, card and membership tickets; prices are fictional.",
+    "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية."
+  },
+  "keyword": {
+    "tr": "fiyat, abonelik",
+    "en": "price, membership",
+    "ar": "سعر، اشتراك"
+  },
+  "path": "teklif-al",
+  "icon": "confirmation_number",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "xqbidi",
+      "6i9e7t"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Ücretler",
+    "en": "Fees",
+    "ar": "الرسوم"
+  },
+  "date": "2026-11-16T20:30:14.492Z",
+  "update": "2026-11-16T20:30:14.498Z"
+}

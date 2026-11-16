@@ -1,0 +1,40 @@
+{
+  "id": "yl0rxk4hfu",
+  "name": {
+    "tr": "Program",
+    "en": "Timetable",
+    "ar": "الجدول"
+  },
+  "description": {
+    "tr": "Gün × saat ders tablosu ve seviye merdiveni.",
+    "en": "Day-by-time timetable and level ladder.",
+    "ar": "جدول الأيام والساعات وسلّم المستويات."
+  },
+  "keyword": {
+    "tr": "ders programı",
+    "en": "timetable",
+    "ar": "جدول الدروس"
+  },
+  "path": "hizmetler",
+  "icon": "calendar_month",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "bh06fz",
+      "6i9e7t"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Program",
+    "en": "Timetable",
+    "ar": "الجدول"
+  },
+  "date": "2026-11-16T20:30:14.477Z",
+  "update": "2026-11-16T20:30:14.483Z"
+}

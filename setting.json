@@ -1,0 +1,54 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Pruva Kulvar: Antalya Muratpaşa’da altı kulvarlı kapalı havuzda çocuk ve yetişkin yüzme dersleri; gün × saat ders tablosu, seviye merdiveni, tek seans ve abonelik biletleri. Demo site; içerik kurgusaldır.",
+    "en": "Pruva Kulvar: swimming lessons for children and adults in a six-lane indoor pool in Muratpasa, Antalya; a day-by-time timetable, a level ladder, single-session and membership tickets. Demo site; content is fictional.",
+    "ar": "برووا كولفار: دروس سباحة للأطفال والكبار في مسبح مغلق من ستة مسارات في موراتباشا بأنطاليا؛ جدول أيام وساعات، وسلّم مستويات، وتذاكر حصة واحدة واشتراكات. موقع تجريبي؛ المحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "yüzme kursu, yüzme dersi, çocuk yüzme, yetişkin yüzme, kulvar, Antalya",
+    "en": "swimming course, swimming lessons, kids swimming, adult swimming, lane, Antalya",
+    "ar": "دورة سباحة، دروس سباحة، سباحة الأطفال، سباحة الكبار، مسار، أنطاليا"
+  },
+  "category": "Kurumsal",
+  "name": "Pruva Kulvar",
+  "domain": "yuzme-3.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "body": "open-sans",
+    "heading": "montserrat",
+    "ar": {
+      "body": "ibm-plex-sans-arabic",
+      "heading": "noto-kufi-arabic"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#CC3A2C",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "6px",
+    "--mx-radius-md": "10px",
+    "--mx-radius-lg": "14px",
+    "--mx-radius-xl": "19px"
+  },
+  "icon": "icon.png"
+}
