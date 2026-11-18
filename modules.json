@@ -14,28 +14,38 @@
         "ariaLabel": {
           "tr": "Demo site uyarısı",
           "en": "Demo site notice",
-          "ar": "تنبيه الموقع التجريبي"
+          "ar": "تنبيه الموقع التجريبي",
+          "de": "Hinweis zur Demo-Website",
+          "ru": "Предупреждение о демонстрационном сайте"
         },
         "text": {
           "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
           "en": "This is a demo site — the content is fictional and no payment is taken",
-          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات",
+          "de": "Dies ist eine Demo-Website — die Inhalte sind fiktiv, es wird keine Zahlung entgegengenommen",
+          "ru": "Это демо-сайт — контент вымышленный, оплата не принимается"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "girisHref": "",
         "girisText": {
           "tr": "Üye Girişi",
           "en": "Login",
-          "ar": "تسجيل الدخول"
+          "ar": "تسجيل الدخول",
+          "de": "Mitglieder-Login",
+          "ru": "Вход для участников"
         },
         "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
       },
@@ -78,28 +88,38 @@
         "badge": {
           "tr": "Emlak",
           "en": "Real estate",
-          "ar": "عقارات"
+          "ar": "عقارات",
+          "de": "Immobilien",
+          "ru": "Недвижимость"
         },
         "title": {
           "tr": "Hayalinizdeki yeri birlikte bulalım",
           "en": "Let's find your dream home together",
-          "ar": "لنجد معًا المكان الذي تحلم به"
+          "ar": "لنجد معًا المكان الذي تحلم به",
+          "de": "Finden wir gemeinsam Ihren Traumort",
+          "ru": "Давайте вместе найдём место вашей мечты"
         },
         "description": {
           "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
           "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
-          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان.",
+          "de": "Ausgewählte Immobilien zum Kauf und zur Miete, transparenter Ablauf, bei jedem Inserat die Nummer der Vollmacht.",
+          "ru": "Избранный портфель недвижимости на продажу и в аренду, прозрачный процесс, номер разрешительного документа в каждом объявлении."
         },
         "btn1Text": {
           "tr": "İlanları gör",
           "en": "Browse listings",
-          "ar": "تصفح الإعلانات"
+          "ar": "تصفح الإعلانات",
+          "de": "Anzeigen durchsuchen",
+          "ru": "Просмотреть объявления"
         },
         "btn1Url": "ilanlar",
         "btn2Text": {
           "tr": "Değerleme",
           "en": "Valuation",
-          "ar": "التقييم"
+          "ar": "التقييم",
+          "de": "Bewertung",
+          "ru": "Оценка"
         },
         "btn2Url": "iletisim"
       },
@@ -129,127 +149,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -289,62 +359,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -361,27 +455,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -390,7 +494,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -401,12 +507,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -415,7 +525,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -423,7 +535,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -434,12 +548,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -451,7 +569,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -462,12 +582,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -479,7 +603,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -490,12 +616,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -507,7 +637,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -518,12 +650,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -535,7 +671,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -546,12 +684,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -563,7 +705,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -574,12 +718,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -591,7 +739,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -602,12 +752,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -642,7 +796,9 @@
           "label": {
             "tr": "Tamamlanan Proje",
             "en": "Completed Projects",
-            "ar": "مشروع منجز"
+            "ar": "مشروع منجز",
+            "de": "Abgeschlossene Projekte",
+            "ru": "Завершённые проекты"
           },
           "icon": "task_alt"
         },
@@ -652,7 +808,9 @@
           "label": {
             "tr": "Mutlu Müşteri",
             "en": "Happy Customers",
-            "ar": "عميل سعيد"
+            "ar": "عميل سعيد",
+            "de": "Zufriedene Kunden",
+            "ru": "Довольные клиенты"
           },
           "icon": "sentiment_satisfied"
         },
@@ -662,7 +820,9 @@
           "label": {
             "tr": "Yıllık Deneyim",
             "en": "Years of Experience",
-            "ar": "سنوات من الخبرة"
+            "ar": "سنوات من الخبرة",
+            "de": "Jahre Erfahrung",
+            "ru": "Лет опыта"
           },
           "icon": "workspace_premium"
         },
@@ -672,7 +832,9 @@
           "label": {
             "tr": "Destek",
             "en": "Support",
-            "ar": "الدعم"
+            "ar": "الدعم",
+            "de": "Support",
+            "ru": "Поддержка"
           },
           "icon": "support_agent"
         }
@@ -696,17 +858,23 @@
         "badge": {
           "tr": "Ekip",
           "en": "Team",
-          "ar": "الفريق"
+          "ar": "الفريق",
+          "de": "Team",
+          "ru": "Команда"
         },
         "title": {
           "tr": "Danışmanlarımız",
           "en": "Our advisors",
-          "ar": "مستشارونا"
+          "ar": "مستشارونا",
+          "de": "Unsere Berater",
+          "ru": "Наши консультанты"
         },
         "description": {
           "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
           "en": "Our experienced team is here to add value to your projects.",
-          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك.",
+          "de": "Unser erfahrenes Team ist hier, um Ihren Projekten Mehrwert zu verleihen.",
+          "ru": "Наша опытная команда готова принести пользу вашим проектам."
         },
         "accentText": "#ffffff"
       },
@@ -718,12 +886,16 @@
           "role": {
             "tr": "Kurucu / CEO",
             "en": "Founder / CEO",
-            "ar": "المؤسس / الرئيس التنفيذي"
+            "ar": "المؤسس / الرئيس التنفيذي",
+            "de": "Gründer / CEO",
+            "ru": "Основатель / CEO"
           },
           "bio": {
             "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
             "en": "Strategy and management with 10+ years of industry experience.",
-            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع.",
+            "de": "Strategie und Management mit über 10 Jahren Branchenerfahrung.",
+            "ru": "Стратегия и управление с опытом работы в отрасли более 10 лет."
           },
           "img": ""
         },
@@ -732,12 +904,16 @@
           "role": {
             "tr": "Tasarım Direktörü",
             "en": "Design Director",
-            "ar": "مدير التصميم"
+            "ar": "مدير التصميم",
+            "de": "Design Director",
+            "ru": "Арт-директор"
           },
           "bio": {
             "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
             "en": "Brand identity and user experience design.",
-            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم.",
+            "de": "Markenidentität und Gestaltung der Nutzererfahrung.",
+            "ru": "Фирменный стиль и дизайн пользовательского опыта."
           },
           "img": ""
         },
@@ -746,12 +922,16 @@
           "role": {
             "tr": "Yazılım Geliştirici",
             "en": "Software Developer",
-            "ar": "مطوّر برمجيات"
+            "ar": "مطوّر برمجيات",
+            "de": "Softwareentwickler",
+            "ru": "Разработчик программного обеспечения"
           },
           "bio": {
             "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
             "en": "Scalable solutions with modern web technologies.",
-            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة.",
+            "de": "Skalierbare Lösungen mit modernen Webtechnologien.",
+            "ru": "Масштабируемые решения на современных веб-технологиях."
           },
           "img": ""
         }
@@ -796,7 +976,9 @@
         "name": {
           "tr": "Bize Ulaşın",
           "en": "Contact Us",
-          "ar": "تواصل معنا"
+          "ar": "تواصل معنا",
+          "de": "Kontaktieren Sie uns",
+          "ru": "Свяжитесь с нами"
         },
         "margin": "30px 0px 30px 0px",
         "linkcolor": "var(--mx-site-primary, #2563eb)",
@@ -850,33 +1032,45 @@
         "name": {
           "tr": "Hakkımızda",
           "en": "About us",
-          "ar": "من نحن"
+          "ar": "من نحن",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "description": {
           "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
           "en": "This page is a theme sample; its content is filled in during demo production.",
-          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي.",
+          "de": "Diese Seite ist ein Theme-Beispiel; der Inhalt wird bei der Demo-Erstellung befüllt.",
+          "ru": "Эта страница — пример темы; содержание заполняется при создании демо."
         },
         "name2": {
           "tr": "Vizyonumuz",
           "en": "Our Vision",
-          "ar": "رؤيتنا"
+          "ar": "رؤيتنا",
+          "de": "Unsere Vision",
+          "ru": "Наше видение"
         },
         "spot2": {
           "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
           "en": "To lead our industry with innovative approaches.",
-          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة.",
+          "de": "In unserer Branche mit innovativen Ansätzen führend zu sein.",
+          "ru": "Быть лидером в нашей отрасли благодаря инновационным подходам."
         },
         "icon2": "visibility",
         "name3": {
           "tr": "Misyonumuz",
           "en": "Our Mission",
-          "ar": "مهمتنا"
+          "ar": "مهمتنا",
+          "de": "Unsere Mission",
+          "ru": "Наша миссия"
         },
         "spot3": {
           "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
           "en": "Deliver needed solutions quickly and transparently.",
-          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية.",
+          "de": "Die benötigten Lösungen schnell und transparent bereitstellen.",
+          "ru": "Быстро и прозрачно предлагать необходимые решения."
         },
         "icon3": "flag",
         "img": "index.jpg",
@@ -887,7 +1081,9 @@
         "title": {
           "tr": "Kurumsal",
           "en": "Corporate",
-          "ar": "المؤسسة"
+          "ar": "المؤسسة",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "stil": ""
       },
@@ -917,127 +1113,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -1077,62 +1323,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -1149,27 +1419,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -1178,7 +1458,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -1189,12 +1471,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -1203,7 +1489,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -1211,7 +1499,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -1222,12 +1512,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -1239,7 +1533,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -1250,12 +1546,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -1267,7 +1567,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -1278,12 +1580,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -1295,7 +1601,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -1306,12 +1614,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -1323,7 +1635,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -1334,12 +1648,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -1351,7 +1669,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -1362,12 +1682,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -1379,7 +1703,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -1390,12 +1716,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -1424,22 +1754,30 @@
         "text": {
           "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
           "en": "This demo was prepared by {brand} —",
-          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —",
+          "de": "Diese Demo wurde von {brand} erstellt —",
+          "ru": "Это демо подготовлено компанией {brand} —"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "ariaLabel": {
           "tr": "Demo bilgisi",
           "en": "Demo credit",
-          "ar": "معلومات العرض التجريبي"
+          "ar": "معلومات العرض التجريبي",
+          "de": "Demo-Hinweis",
+          "ru": "Демо-информация"
         }
       },
       "veri": {
@@ -1479,7 +1817,9 @@
         "cta_ad": {
           "tr": "Seans al",
           "en": "Book a session",
-          "ar": "احجز حصة"
+          "ar": "احجز حصة",
+          "de": "Sitzung buchen",
+          "ru": "Записаться на сеанс"
         },
         "cta_url": "teklif-al",
         "tel": "+90 242 095 61 61",
@@ -1502,7 +1842,9 @@
         "cta": {
           "tr": "Seans al",
           "en": "Book a session",
-          "ar": "احجز حصة"
+          "ar": "احجز حصة",
+          "de": "Sitzung buchen",
+          "ru": "Записаться на сеанс"
         }
       },
       "data": [],
@@ -1543,17 +1885,23 @@
         "ust": {
           "tr": "Yüzme akademisi · Muratpaşa, Antalya",
           "en": "Swim academy · Muratpasa, Antalya",
-          "ar": "أكاديمية سباحة · موراتباشا، أنطاليا"
+          "ar": "أكاديمية سباحة · موراتباشا، أنطاليا",
+          "de": "Schwimmakademie · Muratpaşa, Antalya",
+          "ru": "Академия плавания · Muratpaşa, Анталья"
         },
         "baslik": {
           "tr": "Pruva Kulvar: altı kulvarda yüzme dersi, sayılarla",
           "en": "Pruva Kulvar: swimming lessons across six lanes, in figures",
-          "ar": "برووا كولفار: دروس سباحة في ستة مسارات بالأرقام"
+          "ar": "برووا كولفار: دروس سباحة في ستة مسارات بالأرقام",
+          "de": "Pruva Kulvar: Schwimmunterricht auf sechs Bahnen, in Zahlen",
+          "ru": "Pruva Kulvar: уроки плавания на шести дорожках в цифрах"
         },
         "metin": {
           "tr": "Kulvarı, grubu, suyu ve gözetimi sayıyla anlatıyoruz. Her seansta havuz başında sertifikalı cankurtaran bulunur. Sayılar ve fiyatlar kurgusaldır (demo).",
           "en": "We describe the lanes, groups, water and supervision in figures. A certified lifeguard is poolside at every session. Figures and prices are fictional (demo).",
-          "ar": "نصف المسارات والمجموعات والماء والإشراف بالأرقام. يوجد منقذ معتمد على حافة المسبح في كل حصة. الأرقام والأسعار افتراضية (عرض تجريبي)."
+          "ar": "نصف المسارات والمجموعات والماء والإشراف بالأرقام. يوجد منقذ معتمد على حافة المسبح في كل حصة. الأرقام والأسعار افتراضية (عرض تجريبي).",
+          "de": "Wir beschreiben Bahnen, Gruppen, Wasser und Aufsicht in Zahlen. An jeder Sitzung ist ein zertifizierter Rettungsschwimmer am Pool. Zahlen und Preise sind fiktiv (Demo).",
+          "ru": "Мы описываем дорожки, группы, воду и надзор в цифрах. На каждом занятии у бассейна находится сертифицированный спасатель. Цифры и цены вымышлены (демо)."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -1570,23 +1918,31 @@
         "title": {
           "tr": "Pruva Kulvar: altı kulvarda yüzme dersi, sayılarla",
           "en": "Pruva Kulvar: swimming lessons across six lanes, in figures",
-          "ar": "برووا كولفار: دروس سباحة في ستة مسارات بالأرقام"
+          "ar": "برووا كولفار: دروس سباحة في ستة مسارات بالأرقام",
+          "de": "Pruva Kulvar: Schwimmunterricht auf sechs Bahnen, in Zahlen",
+          "ru": "Pruva Kulvar: уроки плавания на шести дорожках в цифрах"
         },
         "description": {
           "tr": "Sayılar ve fiyatlar kurgusaldır (demo).",
           "en": "Figures and prices are fictional (demo).",
-          "ar": "الأرقام والأسعار افتراضية (عرض تجريبي)."
+          "ar": "الأرقام والأسعار افتراضية (عرض تجريبي).",
+          "de": "Zahlen und Preise sind fiktiv (Demo).",
+          "ru": "Цифры и цены вымышлены (демо)."
         },
         "cta_ad": {
           "tr": "Seans al",
           "en": "Book a session",
-          "ar": "احجز حصة"
+          "ar": "احجز حصة",
+          "de": "Sitzung buchen",
+          "ru": "Записаться на сеанс"
         },
         "cta_url": "teklif-al",
         "cta2_ad": {
           "tr": "Ders programı",
           "en": "Timetable",
-          "ar": "جدول الدروس"
+          "ar": "جدول الدروس",
+          "de": "Stundenplan",
+          "ru": "Расписание занятий"
         },
         "cta2_url": "hizmetler"
       },
@@ -1596,17 +1952,23 @@
           "sonek": {
             "tr": " kulvar",
             "en": " lanes",
-            "ar": " مسارات"
+            "ar": " مسارات",
+            "de": " Bahnen",
+            "ru": " дорожки"
           },
           "etiket": {
             "tr": "25 metrelik kapalı havuz",
             "en": "25-metre indoor pool",
-            "ar": "مسبح مغلق بطول 25 مترًا"
+            "ar": "مسبح مغلق بطول 25 مترًا",
+            "de": "25-Meter-Hallenbad",
+            "ru": "Закрытый бассейн 25 метров"
           },
           "metin": {
             "tr": "İki kulvar çocuklara ayrılır.",
             "en": "Two lanes are kept for children.",
-            "ar": "يُخصَّص مساران للأطفال."
+            "ar": "يُخصَّص مساران للأطفال.",
+            "de": "Zwei Bahnen sind für Kinder reserviert.",
+            "ru": "Две дорожки отведены для детей."
           },
           "ikon": "pool",
           "max": 8
@@ -1616,17 +1978,23 @@
           "sonek": {
             "tr": " kişi",
             "en": " swimmers",
-            "ar": " أشخاص"
+            "ar": " أشخاص",
+            "de": " Personen",
+            "ru": " чел."
           },
           "etiket": {
             "tr": "Grupta en çok",
             "en": "At most per group",
-            "ar": "الحد الأقصى في المجموعة"
+            "ar": "الحد الأقصى في المجموعة",
+            "de": "Am häufigsten in der Gruppe",
+            "ru": "Чаще всего в группе"
           },
           "metin": {
             "tr": "Su alıştırmada 5 kişi.",
             "en": "5 in water-confidence groups.",
-            "ar": "5 أشخاص في مجموعات التأقلم."
+            "ar": "5 أشخاص في مجموعات التأقلم.",
+            "de": "5 Personen in der Wassergewöhnung.",
+            "ru": "5 человек в группе адаптации к воде."
           },
           "ikon": "groups",
           "max": 10
@@ -1636,17 +2004,23 @@
           "sonek": {
             "tr": " °C",
             "en": " °C",
-            "ar": " °C"
+            "ar": " °C",
+            "de": " °C",
+            "ru": " °C"
           },
           "etiket": {
             "tr": "Su sıcaklığı",
             "en": "Water temperature",
-            "ar": "حرارة الماء"
+            "ar": "حرارة الماء",
+            "de": "Wassertemperatur",
+            "ru": "Температура воды"
           },
           "metin": {
             "tr": "Günde iki kez ölçülür ve panoya yazılır.",
             "en": "Measured twice a day and posted on the board.",
-            "ar": "تُقاس مرتين يوميًا وتُكتب على اللوحة."
+            "ar": "تُقاس مرتين يوميًا وتُكتب على اللوحة.",
+            "de": "Wird zweimal täglich gemessen und auf die Tafel geschrieben.",
+            "ru": "Измеряется дважды в день и записывается на доску."
           },
           "ikon": "thermostat",
           "max": 32
@@ -1656,17 +2030,23 @@
           "sonek": {
             "tr": " seans",
             "en": " sessions",
-            "ar": " حصة"
+            "ar": " حصة",
+            "de": " Sitzungen",
+            "ru": " сеансов"
           },
           "etiket": {
             "tr": "Haftalık seans",
             "en": "Sessions per week",
-            "ar": "الحصص الأسبوعية"
+            "ar": "الحصص الأسبوعية",
+            "de": "Sitzungen pro Woche",
+            "ru": "Сеансы в неделю"
           },
           "metin": {
             "tr": "Sabah, akşam ve hafta sonu grupları.",
             "en": "Morning, evening and weekend groups.",
-            "ar": "مجموعات صباحية ومسائية وفي عطلة الأسبوع."
+            "ar": "مجموعات صباحية ومسائية وفي عطلة الأسبوع.",
+            "de": "Gruppen am Morgen, am Abend und am Wochenende.",
+            "ru": "Группы утром, вечером и в выходные."
           },
           "ikon": "event_repeat",
           "max": 80
@@ -1715,17 +2095,23 @@
         "ust": {
           "tr": "Kulvar kuralları",
           "en": "Lane rules",
-          "ar": "قواعد المسار"
+          "ar": "قواعد المسار",
+          "de": "Bahnregeln",
+          "ru": "Правила дорожек"
         },
         "baslik": {
           "tr": "Her kulvarda aynı beş kural",
           "en": "The same five rules in every lane",
-          "ar": "القواعد الخمس نفسها في كل مسار"
+          "ar": "القواعد الخمس نفسها في كل مسار",
+          "de": "Dieselben fünf Regeln auf jeder Bahn",
+          "ru": "Одни и те же пять правил на каждой дорожке"
         },
         "metin": {
           "tr": "Her seansta havuz başında sertifikalı cankurtaran bulunur.",
           "en": "A certified lifeguard is poolside at every session.",
-          "ar": "يوجد منقذ معتمد على حافة المسبح في كل حصة."
+          "ar": "يوجد منقذ معتمد على حافة المسبح في كل حصة.",
+          "de": "Bei jeder Stunde ist am Beckenrand ein zertifizierter Rettungsschwimmer anwesend.",
+          "ru": "На каждом занятии у бассейна находится сертифицированный спасатель."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -1749,17 +2135,23 @@
           "etiket": {
             "tr": "Kural 1",
             "en": "Rule 1",
-            "ar": "القاعدة 1"
+            "ar": "القاعدة 1",
+            "de": "Regel 1",
+            "ru": "Правило 1"
           },
           "baslik": {
             "tr": "Cankurtaran havuz başında",
             "en": "Lifeguard at the poolside",
-            "ar": "المنقذ على حافة المسبح"
+            "ar": "المنقذ على حافة المسبح",
+            "de": "Rettungsschwimmer am Pool",
+            "ru": "Спасатель у бассейна"
           },
           "metin": {
             "tr": "Eğitmenden ayrı, her seansta bir cankurtaran.",
             "en": "A lifeguard at every session, separate from the coach.",
-            "ar": "منقذ في كل حصة إضافةً إلى المدرب."
+            "ar": "منقذ في كل حصة إضافةً إلى المدرب.",
+            "de": "Ein Rettungsschwimmer bei jeder Sitzung, unabhängig vom Trainer.",
+            "ru": "Спасатель на каждой сессии, отдельно от тренера."
           }
         },
         {
@@ -1767,17 +2159,23 @@
           "etiket": {
             "tr": "Kural 2",
             "en": "Rule 2",
-            "ar": "القاعدة 2"
+            "ar": "القاعدة 2",
+            "de": "Regel 2",
+            "ru": "Правило 2"
           },
           "baslik": {
             "tr": "Küçük grup",
             "en": "Small groups",
-            "ar": "مجموعات صغيرة"
+            "ar": "مجموعات صغيرة",
+            "de": "Kleine Gruppen",
+            "ru": "Небольшие группы"
           },
           "metin": {
             "tr": "Grupta en çok sekiz kişi, su alıştırmada beş.",
             "en": "At most eight per group, five in water confidence.",
-            "ar": "ثمانية أشخاص كحد أقصى، وخمسة في مجموعات التأقلم."
+            "ar": "ثمانية أشخاص كحد أقصى، وخمسة في مجموعات التأقلم.",
+            "de": "Maximal acht Personen pro Gruppe, fünf im Wasser-Vertrauens-Training.",
+            "ru": "Не более восьми человек в группе, пять в занятиях по уверенности в воде."
           }
         },
         {
@@ -1785,17 +2183,23 @@
           "etiket": {
             "tr": "Kural 3",
             "en": "Rule 3",
-            "ar": "القاعدة 3"
+            "ar": "القاعدة 3",
+            "de": "Regel 3",
+            "ru": "Правило 3"
           },
           "baslik": {
             "tr": "Ölçülen su",
             "en": "Tested water",
-            "ar": "ماء مفحوص"
+            "ar": "ماء مفحوص",
+            "de": "Getestetes Wasser",
+            "ru": "Тестированная вода"
           },
           "metin": {
             "tr": "Klor ve pH günde iki kez ölçülür, panoya yazılır.",
             "en": "Chlorine and pH are tested twice a day and posted.",
-            "ar": "يُقاس الكلور ودرجة الحموضة مرتين يوميًا ويُعلَن ذلك."
+            "ar": "يُقاس الكلور ودرجة الحموضة مرتين يوميًا ويُعلَن ذلك.",
+            "de": "Chlor und pH werden zweimal täglich gemessen und an der Tafel notiert.",
+            "ru": "Хлор и pH измеряются дважды в день и записываются на доске."
           }
         },
         {
@@ -1803,17 +2207,23 @@
           "etiket": {
             "tr": "Kural 4",
             "en": "Rule 4",
-            "ar": "القاعدة 4"
+            "ar": "القاعدة 4",
+            "de": "Regel 4",
+            "ru": "Правило 4"
           },
           "baslik": {
             "tr": "Duş ve bone",
             "en": "Shower and cap",
-            "ar": "الاستحمام والقبعة"
+            "ar": "الاستحمام والقبعة",
+            "de": "Dusche und Badekappe",
+            "ru": "Душ и шапочка для плавания"
           },
           "metin": {
             "tr": "Havuza girmeden duş; bone zorunludur.",
             "en": "Shower before entering; caps are required.",
-            "ar": "الاستحمام قبل الدخول، والقبعة إلزامية."
+            "ar": "الاستحمام قبل الدخول، والقبعة إلزامية.",
+            "de": "Vor dem Betreten des Beckens duschen; Badekappe ist Pflicht.",
+            "ru": "Перед входом в бассейн принять душ; шапочка обязательна."
           }
         },
         {
@@ -1821,17 +2231,23 @@
           "etiket": {
             "tr": "Kural 5",
             "en": "Rule 5",
-            "ar": "القاعدة 5"
+            "ar": "القاعدة 5",
+            "de": "Regel 5",
+            "ru": "Правило 5"
           },
           "baslik": {
             "tr": "Yazılı seviye notu",
             "en": "Written level note",
-            "ar": "ملاحظة مستوى مكتوبة"
+            "ar": "ملاحظة مستوى مكتوبة",
+            "de": "Schriftliche Level-Bemerkung",
+            "ru": "Письменная отметка об уровне"
           },
           "metin": {
             "tr": "Dönem sonunda her yüzücüye kısa not.",
             "en": "A short note for every swimmer at the end of term.",
-            "ar": "ملاحظة قصيرة لكل سبّاح في نهاية الفصل."
+            "ar": "ملاحظة قصيرة لكل سبّاح في نهاية الفصل.",
+            "de": "Am Ende des Semesters erhält jeder Schwimmer eine kurze Notiz.",
+            "ru": "В конце семестра каждый пловец получает короткую записку."
           }
         }
       ],
@@ -1877,17 +2293,23 @@
         "ust": {
           "tr": "Eğitmenler",
           "en": "Coaches",
-          "ar": "المدربون"
+          "ar": "المدربون",
+          "de": "Dozenten",
+          "ru": "Преподаватели"
         },
         "baslik": {
           "tr": "Kulvar başındaki ekip",
           "en": "The team at the lane end",
-          "ar": "الفريق عند طرف المسار"
+          "ar": "الفريق عند طرف المسار",
+          "de": "Das Team am Ende der Bahn",
+          "ru": "Команда на конце дорожки"
         },
         "metin": {
           "tr": "Köşedeki sayı eğitmenlik yılıdır; çubuklar haftalık seans ve grup sınırını gösterir. Kurgusal profiller; portre kullanılmaz.",
           "en": "The corner number is years of coaching; the bars show weekly sessions and the group limit. Fictional profiles; no portraits are used.",
-          "ar": "الرقم في الزاوية هو سنوات التدريب، والأشرطة تُظهر الحصص الأسبوعية وحدّ المجموعة. ملفات افتراضية؛ لا تُستخدم صور شخصية."
+          "ar": "الرقم في الزاوية هو سنوات التدريب، والأشرطة تُظهر الحصص الأسبوعية وحدّ المجموعة. ملفات افتراضية؛ لا تُستخدم صور شخصية.",
+          "de": "Die Zahl in der Ecke ist das Trainerjahr; die Balken zeigen wöchentliche Sitzungen und das Gruppenlimit. Fiktive Profile; es werden keine Porträts verwendet.",
+          "ru": "Число в углу — стаж тренера в годах; столбики показывают еженедельные занятия и лимит группы. Профили вымышленные; портреты не используются."
         },
         "bg": "var(--mx-site-text, #111318)",
         "text": "var(--mx-site-bg, #ffffff)",
@@ -1911,25 +2333,33 @@
           "unvan": {
             "tr": "Baş eğitmen",
             "en": "Head coach",
-            "ar": "المدربة الرئيسية"
+            "ar": "المدربة الرئيسية",
+            "de": "Haupttrainer",
+            "ru": "Главный тренер"
           },
           "kod": {
             "tr": "YIL",
             "en": "YRS",
-            "ar": "سنة"
+            "ar": "سنة",
+            "de": "JAHR",
+            "ru": "ГОД"
           },
           "puan": 14,
           "metin": {
             "tr": "Yetişkin teknik grupları (kurgusal profil).",
             "en": "Adult technique groups (fictional profile).",
-            "ar": "مجموعات تقنيات الكبار (ملف افتراضي)."
+            "ar": "مجموعات تقنيات الكبار (ملف افتراضي).",
+            "de": "Technikgruppen für Erwachsene (fiktives Profil).",
+            "ru": "Технические группы для взрослых (условный профиль)."
           },
           "istatistik": [
             {
               "ad": {
                 "tr": "Haftalık seans",
                 "en": "Weekly sessions",
-                "ar": "حصص أسبوعية"
+                "ar": "حصص أسبوعية",
+                "de": "Sitzungen pro Woche",
+                "ru": "Сеансы в неделю"
               },
               "deger": 16
             },
@@ -1937,7 +2367,9 @@
               "ad": {
                 "tr": "Grup sınırı",
                 "en": "Group limit",
-                "ar": "حد المجموعة"
+                "ar": "حد المجموعة",
+                "de": "Gruppenlimit",
+                "ru": "Лимит группы"
               },
               "deger": 8
             }
@@ -1948,25 +2380,33 @@
           "unvan": {
             "tr": "Gelişim eğitmeni",
             "en": "Improver coach",
-            "ar": "مدرب المتوسطين"
+            "ar": "مدرب المتوسطين",
+            "de": "Entwicklungstrainer",
+            "ru": "Тренер по развитию"
           },
           "kod": {
             "tr": "YIL",
             "en": "YRS",
-            "ar": "سنة"
+            "ar": "سنة",
+            "de": "JAHR",
+            "ru": "ГОД"
           },
           "puan": 9,
           "metin": {
             "tr": "Çocuk gelişim ve yetişkin başlangıç (kurgusal profil).",
             "en": "Kids improver and adult beginner (fictional profile).",
-            "ar": "تطوّر الأطفال ومبتدئو الكبار (ملف افتراضي)."
+            "ar": "تطوّر الأطفال ومبتدئو الكبار (ملف افتراضي).",
+            "de": "Kindesentwicklung und Erwachsenen-Einsteiger (fiktives Profil).",
+            "ru": "Детское развитие и начальный уровень для взрослых (вымышленный профиль)."
           },
           "istatistik": [
             {
               "ad": {
                 "tr": "Haftalık seans",
                 "en": "Weekly sessions",
-                "ar": "حصص أسبوعية"
+                "ar": "حصص أسبوعية",
+                "de": "Sitzungen pro Woche",
+                "ru": "Сеансы в неделю"
               },
               "deger": 18
             },
@@ -1974,7 +2414,9 @@
               "ad": {
                 "tr": "Grup sınırı",
                 "en": "Group limit",
-                "ar": "حد المجموعة"
+                "ar": "حد المجموعة",
+                "de": "Gruppenlimit",
+                "ru": "Лимит группы"
               },
               "deger": 8
             }
@@ -1985,25 +2427,33 @@
           "unvan": {
             "tr": "Su alıştırma eğitmeni",
             "en": "Water-confidence coach",
-            "ar": "مدربة التأقلم مع الماء"
+            "ar": "مدربة التأقلم مع الماء",
+            "de": "Wassergewöhnungstrainer",
+            "ru": "Тренер по адаптации к воде"
           },
           "kod": {
             "tr": "YIL",
             "en": "YRS",
-            "ar": "سنة"
+            "ar": "سنة",
+            "de": "JAHR",
+            "ru": "ГОД"
           },
           "puan": 7,
           "metin": {
             "tr": "4–6 yaş su alıştırma (kurgusal profil).",
             "en": "Water confidence for ages 4–6 (fictional profile).",
-            "ar": "التأقلم مع الماء لعمر 4–6 سنوات (ملف افتراضي)."
+            "ar": "التأقلم مع الماء لعمر 4–6 سنوات (ملف افتراضي).",
+            "de": "Wasserangewöhnung für 4–6-Jährige (fiktives Profil).",
+            "ru": "Адаптация к воде для детей 4–6 лет (вымышленный профиль)."
           },
           "istatistik": [
             {
               "ad": {
                 "tr": "Haftalık seans",
                 "en": "Weekly sessions",
-                "ar": "حصص أسبوعية"
+                "ar": "حصص أسبوعية",
+                "de": "Sitzungen pro Woche",
+                "ru": "Сеансы в неделю"
               },
               "deger": 12
             },
@@ -2011,7 +2461,9 @@
               "ad": {
                 "tr": "Grup sınırı",
                 "en": "Group limit",
-                "ar": "حد المجموعة"
+                "ar": "حد المجموعة",
+                "de": "Gruppenlimit",
+                "ru": "Лимит группы"
               },
               "deger": 5
             }
@@ -2022,25 +2474,33 @@
           "unvan": {
             "tr": "Cankurtaran ve eğitmen",
             "en": "Lifeguard and coach",
-            "ar": "منقذ ومدرب"
+            "ar": "منقذ ومدرب",
+            "de": "Rettungsschwimmer und Trainer",
+            "ru": "Спасатель и тренер"
           },
           "kod": {
             "tr": "YIL",
             "en": "YRS",
-            "ar": "سنة"
+            "ar": "سنة",
+            "de": "JAHR",
+            "ru": "ГОД"
           },
           "puan": 6,
           "metin": {
             "tr": "Çocuk başlangıç; hafta sonu cankurtaran (kurgusal profil).",
             "en": "Kids beginner; weekend lifeguard (fictional profile).",
-            "ar": "مبتدئو الأطفال؛ منقذ في عطلة الأسبوع (ملف افتراضي)."
+            "ar": "مبتدئو الأطفال؛ منقذ في عطلة الأسبوع (ملف افتراضي).",
+            "de": "Kinder-Anfänger; Rettungsschwimmerin am Wochenende (fiktives Profil).",
+            "ru": "Начальный уровень для детей; спасатель по выходным (вымышленный профиль)."
           },
           "istatistik": [
             {
               "ad": {
                 "tr": "Haftalık seans",
                 "en": "Weekly sessions",
-                "ar": "حصص أسبوعية"
+                "ar": "حصص أسبوعية",
+                "de": "Sitzungen pro Woche",
+                "ru": "Сеансы в неделю"
               },
               "deger": 14
             },
@@ -2048,7 +2508,9 @@
               "ad": {
                 "tr": "Grup sınırı",
                 "en": "Group limit",
-                "ar": "حد المجموعة"
+                "ar": "حد المجموعة",
+                "de": "Gruppenlimit",
+                "ru": "Лимит группы"
               },
               "deger": 8
             }
@@ -2099,22 +2561,30 @@
         "ust": {
           "tr": "Havuz saatleri",
           "en": "Pool hours",
-          "ar": "ساعات المسبح"
+          "ar": "ساعات المسبح",
+          "de": "Poolzeiten",
+          "ru": "Часы работы бассейна"
         },
         "baslik": {
           "tr": "Şu an havuz açık mı?",
           "en": "Is the pool open right now?",
-          "ar": "هل المسبح مفتوح الآن؟"
+          "ar": "هل المسبح مفتوح الآن؟",
+          "de": "Ist der Pool gerade offen?",
+          "ru": "Бассейн сейчас открыт?"
         },
         "metin": {
           "tr": "Çubuklar 24 saatlik eksende açık saatleri gösterir; dikey çizgi şimdiki zamandır. Kayıt için arayın ya da WhatsApp’tan yazın. Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
           "en": "The bars show opening hours on a 24-hour axis; the vertical line is the current time. Call or write on WhatsApp to enrol. If you have a chronic condition, consult your doctor before starting lessons.",
-          "ar": "تُظهر الأشرطة ساعات العمل على محور 24 ساعة، والخط العمودي هو الوقت الحالي. للتسجيل اتصل أو راسلنا عبر واتساب. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس."
+          "ar": "تُظهر الأشرطة ساعات العمل على محور 24 ساعة، والخط العمودي هو الوقت الحالي. للتسجيل اتصل أو راسلنا عبر واتساب. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس.",
+          "de": "Die Balken zeigen die offenen Zeiten auf einer 24-Stunden-Achse; die senkrechte Linie ist die aktuelle Zeit. Rufen Sie zur Anmeldung an oder schreiben Sie per WhatsApp. Bei einer chronischen Erkrankung fragen Sie vor Kursbeginn Ihren Arzt.",
+          "ru": "Полосы показывают открытые часы на 24-часовой оси; вертикальная линия — текущее время. Для записи позвоните или напишите в WhatsApp. При хроническом заболевании проконсультируйтесь с врачом перед началом занятий."
         },
         "adres": {
           "tr": "Lara Caddesi No: 210, Muratpaşa, Antalya (kurgusal adres)",
           "en": "210 Lara Avenue, Muratpasa, Antalya (fictional address)",
-          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)"
+          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)",
+          "de": "Lara Caddesi No: 210, Muratpaşa, Antalya (fiktive Adresse)",
+          "ru": "Lara Caddesi No: 210, Муратпаша, Анталья (вымышленный адрес)"
         },
         "telefon": "+90 242 095 61 61",
         "eposta": "kayit@pruvakulvar.example",
@@ -2122,14 +2592,18 @@
         "saat": {
           "tr": "Pzt–Cuma 07:00–21:30 · Cumartesi 08:00–20:00 · Pazar 09:00–14:00",
           "en": "Mon–Fri 07:00–21:30 · Saturday 08:00–20:00 · Sunday 09:00–14:00",
-          "ar": "الاثنين–الجمعة 07:00–21:30 · السبت 08:00–20:00 · الأحد 09:00–14:00"
+          "ar": "الاثنين–الجمعة 07:00–21:30 · السبت 08:00–20:00 · الأحد 09:00–14:00",
+          "de": "Mo–Fr 07:00–21:30 · Sa 08:00–20:00 · So 09:00–14:00",
+          "ru": "Пн–Пт 07:00–21:30 · Сб 08:00–20:00 · Вс 09:00–14:00"
         },
         "haritaUrl": "",
         "haritaGomme": "",
         "waMesaj": {
           "tr": "Merhaba Pruva Kulvar, kayıt hakkında bilgi almak istiyorum.",
           "en": "Hello Pruva Kulvar, I would like to know about enrolment.",
-          "ar": "مرحبًا برووا كولفار، أودّ معرفة المزيد عن التسجيل."
+          "ar": "مرحبًا برووا كولفار، أودّ معرفة المزيد عن التسجيل.",
+          "de": "Hallo Pruva Kulvar, ich möchte Informationen zur Anmeldung.",
+          "ru": "Здравствуйте, Pruva Kulvar, я хочу узнать о записи."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2147,40 +2621,54 @@
         "address": {
           "tr": "Lara Caddesi No: 210, Muratpaşa, Antalya (kurgusal adres)",
           "en": "210 Lara Avenue, Muratpasa, Antalya (fictional address)",
-          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)"
+          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)",
+          "de": "Lara Caddesi No: 210, Muratpaşa, Antalya (fiktive Adresse)",
+          "ru": "Lara Caddesi No: 210, Муратпаша, Анталья (вымышленный адрес)"
         },
         "phone": "+90 242 095 61 61",
         "email": "kayit@pruvakulvar.example",
         "hours": {
           "tr": "Pzt–Cuma 07:00–21:30 · Cumartesi 08:00–20:00 · Pazar 09:00–14:00",
           "en": "Mon–Fri 07:00–21:30 · Saturday 08:00–20:00 · Sunday 09:00–14:00",
-          "ar": "الاثنين–الجمعة 07:00–21:30 · السبت 08:00–20:00 · الأحد 09:00–14:00"
+          "ar": "الاثنين–الجمعة 07:00–21:30 · السبت 08:00–20:00 · الأحد 09:00–14:00",
+          "de": "Mo–Fr 07:00–21:30 · Sa 08:00–20:00 · So 09:00–14:00",
+          "ru": "Пн–Пт 07:00–21:30 · Сб 08:00–20:00 · Вс 09:00–14:00"
         },
         "social": [],
         "title": {
           "tr": "Şu an havuz açık mı?",
           "en": "Is the pool open right now?",
-          "ar": "هل المسبح مفتوح الآن؟"
+          "ar": "هل المسبح مفتوح الآن؟",
+          "de": "Ist der Pool gerade offen?",
+          "ru": "Бассейн сейчас открыт?"
         },
         "description": {
           "tr": "Her seansta havuz başında sertifikalı cankurtaran bulunur.",
           "en": "A certified lifeguard is poolside at every session.",
-          "ar": "يوجد منقذ معتمد على حافة المسبح في كل حصة."
+          "ar": "يوجد منقذ معتمد على حافة المسبح في كل حصة.",
+          "de": "Bei jeder Stunde ist am Beckenrand ein zertifizierter Rettungsschwimmer anwesend.",
+          "ru": "На каждом занятии у бассейна находится сертифицированный спасатель."
         },
         "panelTitle": {
           "tr": "Pruva Kulvar",
           "en": "Pruva Kulvar",
-          "ar": "Pruva Kulvar"
+          "ar": "Pruva Kulvar",
+          "de": "Pruva Kulvar",
+          "ru": "Pruva Kulvar"
         },
         "panelText": {
           "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
           "en": "Images are representative; this is a setup demo.",
-          "ar": "الصور تمثيلية وهذا عرض تجريبي."
+          "ar": "الصور تمثيلية وهذا عرض تجريبي.",
+          "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
+          "ru": "Изображения условные; это демонстрация установки."
         },
         "formTitle": {
           "tr": "Teklif formu",
           "en": "Quote form",
-          "ar": "نموذج الطلب"
+          "ar": "نموذج الطلب",
+          "de": "Angebotsformular",
+          "ru": "Форма запроса предложения"
         },
         "subjects": [
           {
@@ -2188,7 +2676,9 @@
             "name": {
               "tr": "Yeni talep",
               "en": "New request",
-              "ar": "طلب جديد"
+              "ar": "طلب جديد",
+              "de": "Neue Anfrage",
+              "ru": "Новый запрос"
             }
           },
           {
@@ -2196,7 +2686,9 @@
             "name": {
               "tr": "Ölçü ve keşif",
               "en": "Measure and survey",
-              "ar": "قياس واستقصاء"
+              "ar": "قياس واستقصاء",
+              "de": "Aufmaß und Besichtigung",
+              "ru": "Замеры и осмотр"
             }
           },
           {
@@ -2204,7 +2696,9 @@
             "name": {
               "tr": "Teknik soru",
               "en": "Technical question",
-              "ar": "سؤال فني"
+              "ar": "سؤال فني",
+              "de": "Technische Frage",
+              "ru": "Технический вопрос"
             }
           },
           {
@@ -2212,19 +2706,25 @@
             "name": {
               "tr": "Diğer",
               "en": "Other",
-              "ar": "أخرى"
+              "ar": "أخرى",
+              "de": "Sonstiges",
+              "ru": "Другое"
             }
           }
         ],
         "kvkkText": {
           "tr": "Kişisel verilerimin bu talebin yanıtlanması amacıyla işlenmesine ilişkin aydınlatma metnini okudum.",
           "en": "I have read the privacy notice on how my personal data is processed to answer this request.",
-          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب."
+          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب.",
+          "de": "Ich habe die Datenschutzerklärung zur Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gelesen.",
+          "ru": "Я ознакомился(лась) с уведомлением о конфиденциальности об обработке моих персональных данных для ответа на этот запрос."
         },
         "kvkkLinkText": {
           "tr": "Aydınlatma metni",
           "en": "Privacy notice",
-          "ar": "إشعار الخصوصية"
+          "ar": "إشعار الخصوصية",
+          "de": "Datenschutzhinweis",
+          "ru": "Информация об обработке данных"
         },
         "kvkkHref": "kisiselveriler"
       },
@@ -2269,24 +2769,32 @@
         "ust": {
           "tr": "Ders programı",
           "en": "Timetable",
-          "ar": "جدول الدروس"
+          "ar": "جدول الدروس",
+          "de": "Stundenplan",
+          "ru": "Расписание занятий"
         },
         "baslik": {
           "tr": "Hangi gün, hangi kulvar?",
           "en": "Which day, which lane?",
-          "ar": "أي يوم وأي مسار؟"
+          "ar": "أي يوم وأي مسار؟",
+          "de": "Welcher Tag, welche Bahn?",
+          "ru": "Какой день, какая дорожка?"
         },
         "metin": {
           "tr": "Seviye çipiyle tabloyu süzün; telefonda gün sekmesiyle tek günü görün. Seans 45–50 dakikadır. Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
           "en": "Filter the table with a level chip; on a phone, view one day with the day tabs. Sessions last 45–50 minutes. If you have a chronic condition, consult your doctor before starting lessons.",
-          "ar": "صفِّ الجدول بشريحة المستوى، وعلى الهاتف اعرض يومًا واحدًا عبر تبويب الأيام. تستغرق الحصة 45–50 دقيقة. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس."
+          "ar": "صفِّ الجدول بشريحة المستوى، وعلى الهاتف اعرض يومًا واحدًا عبر تبويب الأيام. تستغرق الحصة 45–50 دقيقة. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس.",
+          "de": "Filtern Sie die Tabelle mit einem Level-Chip; auf dem Handy sehen Sie einen Tag über die Tages-Tabs. Sitzungen dauern 45–50 Minuten. Bei einer chronischen Erkrankung konsultieren Sie Ihren Arzt, bevor Sie mit den Unterrichtsstunden beginnen.",
+          "ru": "Фильтруйте таблицу с помощью чипа уровня; на телефоне просматривайте один день через вкладки дней. Занятия длятся 45–50 минут. При хронических заболеваниях проконсультируйтесь с врачом перед началом уроков."
         },
         "img": "",
         "img2": "",
         "cta_ad": {
           "tr": "Seans al",
           "en": "Book a session",
-          "ar": "احجز حصة"
+          "ar": "احجز حصة",
+          "de": "Sitzung buchen",
+          "ru": "Записаться на сеанс"
         },
         "cta_url": "teklif-al",
         "cta2_ad": "",
@@ -2304,12 +2812,16 @@
         "seviyeAd": {
           "tr": "Seviye",
           "en": "Level",
-          "ar": "المستوى"
+          "ar": "المستوى",
+          "de": "Niveau",
+          "ru": "Уровень"
         },
         "gunAd": {
           "tr": "Gün",
           "en": "Day",
-          "ar": "اليوم"
+          "ar": "اليوم",
+          "de": "Tag",
+          "ru": "День"
         },
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
         "color": "var(--mx-site-text, #111318)",
@@ -2329,19 +2841,25 @@
           "baslik": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           },
           "metin": {
             "tr": "Kulvar 1 · Nil Akman",
             "en": "Lane 1 · Nil Akman",
-            "ar": "المسار 1 · Nil Akman"
+            "ar": "المسار 1 · Nil Akman",
+            "de": "Bahn 1 · Nil Akman",
+            "ru": "Дорожка 1 · Нил Акман"
           },
           "gun": 1,
           "saat": "17:00",
           "seviye": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           }
         },
         {
@@ -2349,19 +2867,25 @@
           "baslik": {
             "tr": "Çocuk başlangıç",
             "en": "Kids beginner",
-            "ar": "مبتدئو الأطفال"
+            "ar": "مبتدئو الأطفال",
+            "de": "Kinder-Einstieg",
+            "ru": "Детский старт"
           },
           "metin": {
             "tr": "Kulvar 2 · Baran Ozel",
             "en": "Lane 2 · Baran Ozel",
-            "ar": "المسار 2 · Baran Ozel"
+            "ar": "المسار 2 · Baran Ozel",
+            "de": "Bahn 2 · Baran Ozel",
+            "ru": "Дорожка 2 · Баран Озел"
           },
           "gun": 1,
           "saat": "18:00",
           "seviye": {
             "tr": "Başlangıç",
             "en": "Beginner",
-            "ar": "مبتدئ"
+            "ar": "مبتدئ",
+            "de": "Anfänger",
+            "ru": "Начинающий"
           }
         },
         {
@@ -2369,19 +2893,25 @@
           "baslik": {
             "tr": "Yetişkin teknik",
             "en": "Adult technique",
-            "ar": "تقنيات الكبار"
+            "ar": "تقنيات الكبار",
+            "de": "Erwachsenentechnik",
+            "ru": "Техника для взрослых"
           },
           "metin": {
             "tr": "Kulvar 5 · Ece Arman",
             "en": "Lane 5 · Ece Arman",
-            "ar": "المسار 5 · Ece Arman"
+            "ar": "المسار 5 · Ece Arman",
+            "de": "Bahn 5 · Ece Arman",
+            "ru": "Дорожка 5 · Ece Arman"
           },
           "gun": 1,
           "saat": "20:00",
           "seviye": {
             "tr": "Yetişkin",
             "en": "Adult",
-            "ar": "الكبار"
+            "ar": "الكبار",
+            "de": "Erwachsene",
+            "ru": "Взрослые"
           }
         },
         {
@@ -2389,19 +2919,25 @@
           "baslik": {
             "tr": "Çocuk gelişim",
             "en": "Kids improver",
-            "ar": "تطوّر الأطفال"
+            "ar": "تطوّر الأطفال",
+            "de": "Kindliche Entwicklung",
+            "ru": "Развитие детей"
           },
           "metin": {
             "tr": "Kulvar 3 · Tolga Sezer",
             "en": "Lane 3 · Tolga Sezer",
-            "ar": "المسار 3 · Tolga Sezer"
+            "ar": "المسار 3 · Tolga Sezer",
+            "de": "Bahn 3 · Tolga Sezer",
+            "ru": "Дорожка 3 · Толга Сезер"
           },
           "gun": 2,
           "saat": "18:00",
           "seviye": {
             "tr": "Gelişim",
             "en": "Improver",
-            "ar": "متوسط"
+            "ar": "متوسط",
+            "de": "Entwicklung",
+            "ru": "Развитие"
           }
         },
         {
@@ -2409,19 +2945,25 @@
           "baslik": {
             "tr": "Sabah yetişkin",
             "en": "Early adult",
-            "ar": "الكبار صباحًا"
+            "ar": "الكبار صباحًا",
+            "de": "Erwachsene vormittags",
+            "ru": "Взрослые утром"
           },
           "metin": {
             "tr": "Kulvar 6 · Ece Arman",
             "en": "Lane 6 · Ece Arman",
-            "ar": "المسار 6 · Ece Arman"
+            "ar": "المسار 6 · Ece Arman",
+            "de": "Bahn 6 · Ece Arman",
+            "ru": "Дорожка 6 · Эче Арман"
           },
           "gun": 2,
           "saat": "07:00",
           "seviye": {
             "tr": "Yetişkin",
             "en": "Adult",
-            "ar": "الكبار"
+            "ar": "الكبار",
+            "de": "Erwachsene",
+            "ru": "Взрослые"
           }
         },
         {
@@ -2429,19 +2971,25 @@
           "baslik": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           },
           "metin": {
             "tr": "Kulvar 1 · Nil Akman",
             "en": "Lane 1 · Nil Akman",
-            "ar": "المسار 1 · Nil Akman"
+            "ar": "المسار 1 · Nil Akman",
+            "de": "Bahn 1 · Nil Akman",
+            "ru": "Дорожка 1 · Нил Акман"
           },
           "gun": 3,
           "saat": "17:00",
           "seviye": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           }
         },
         {
@@ -2449,19 +2997,25 @@
           "baslik": {
             "tr": "Çocuk başlangıç",
             "en": "Kids beginner",
-            "ar": "مبتدئو الأطفال"
+            "ar": "مبتدئو الأطفال",
+            "de": "Kinder-Einstieg",
+            "ru": "Детский старт"
           },
           "metin": {
             "tr": "Kulvar 2 · Baran Ozel",
             "en": "Lane 2 · Baran Ozel",
-            "ar": "المسار 2 · Baran Ozel"
+            "ar": "المسار 2 · Baran Ozel",
+            "de": "Bahn 2 · Baran Ozel",
+            "ru": "Дорожка 2 · Баран Озел"
           },
           "gun": 3,
           "saat": "18:00",
           "seviye": {
             "tr": "Başlangıç",
             "en": "Beginner",
-            "ar": "مبتدئ"
+            "ar": "مبتدئ",
+            "de": "Anfänger",
+            "ru": "Начинающий"
           }
         },
         {
@@ -2469,19 +3023,25 @@
           "baslik": {
             "tr": "Yetişkin başlangıç",
             "en": "Adult beginner",
-            "ar": "مبتدئو الكبار"
+            "ar": "مبتدئو الكبار",
+            "de": "Anfänger (Erwachsene)",
+            "ru": "Начальный уровень для взрослых"
           },
           "metin": {
             "tr": "Kulvar 4 · Tolga Sezer",
             "en": "Lane 4 · Tolga Sezer",
-            "ar": "المسار 4 · Tolga Sezer"
+            "ar": "المسار 4 · Tolga Sezer",
+            "de": "Bahn 4 · Tolga Sezer",
+            "ru": "Дорожка 4 · Толга Сезер"
           },
           "gun": 3,
           "saat": "20:00",
           "seviye": {
             "tr": "Yetişkin",
             "en": "Adult",
-            "ar": "الكبار"
+            "ar": "الكبار",
+            "de": "Erwachsene",
+            "ru": "Взрослые"
           }
         },
         {
@@ -2489,19 +3049,25 @@
           "baslik": {
             "tr": "Çocuk gelişim",
             "en": "Kids improver",
-            "ar": "تطوّر الأطفال"
+            "ar": "تطوّر الأطفال",
+            "de": "Kindliche Entwicklung",
+            "ru": "Развитие детей"
           },
           "metin": {
             "tr": "Kulvar 3 · Tolga Sezer",
             "en": "Lane 3 · Tolga Sezer",
-            "ar": "المسار 3 · Tolga Sezer"
+            "ar": "المسار 3 · Tolga Sezer",
+            "de": "Bahn 3 · Tolga Sezer",
+            "ru": "Дорожка 3 · Толга Сезер"
           },
           "gun": 4,
           "saat": "18:00",
           "seviye": {
             "tr": "Gelişim",
             "en": "Improver",
-            "ar": "متوسط"
+            "ar": "متوسط",
+            "de": "Entwicklung",
+            "ru": "Развитие"
           }
         },
         {
@@ -2509,19 +3075,25 @@
           "baslik": {
             "tr": "Sabah yetişkin",
             "en": "Early adult",
-            "ar": "الكبار صباحًا"
+            "ar": "الكبار صباحًا",
+            "de": "Erwachsene vormittags",
+            "ru": "Взрослые утром"
           },
           "metin": {
             "tr": "Kulvar 6 · Ece Arman",
             "en": "Lane 6 · Ece Arman",
-            "ar": "المسار 6 · Ece Arman"
+            "ar": "المسار 6 · Ece Arman",
+            "de": "Bahn 6 · Ece Arman",
+            "ru": "Дорожка 6 · Эче Арман"
           },
           "gun": 4,
           "saat": "07:00",
           "seviye": {
             "tr": "Yetişkin",
             "en": "Adult",
-            "ar": "الكبار"
+            "ar": "الكبار",
+            "de": "Erwachsene",
+            "ru": "Взрослые"
           }
         },
         {
@@ -2529,19 +3101,25 @@
           "baslik": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           },
           "metin": {
             "tr": "Kulvar 1 · Nil Akman",
             "en": "Lane 1 · Nil Akman",
-            "ar": "المسار 1 · Nil Akman"
+            "ar": "المسار 1 · Nil Akman",
+            "de": "Bahn 1 · Nil Akman",
+            "ru": "Дорожка 1 · Нил Акман"
           },
           "gun": 6,
           "saat": "10:00",
           "seviye": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           }
         },
         {
@@ -2549,19 +3127,25 @@
           "baslik": {
             "tr": "Çocuk başlangıç",
             "en": "Kids beginner",
-            "ar": "مبتدئو الأطفال"
+            "ar": "مبتدئو الأطفال",
+            "de": "Kinder-Einstieg",
+            "ru": "Детский старт"
           },
           "metin": {
             "tr": "Kulvar 2 · Baran Ozel",
             "en": "Lane 2 · Baran Ozel",
-            "ar": "المسار 2 · Baran Ozel"
+            "ar": "المسار 2 · Baran Ozel",
+            "de": "Bahn 2 · Baran Ozel",
+            "ru": "Дорожка 2 · Баран Озел"
           },
           "gun": 6,
           "saat": "11:00",
           "seviye": {
             "tr": "Başlangıç",
             "en": "Beginner",
-            "ar": "مبتدئ"
+            "ar": "مبتدئ",
+            "de": "Anfänger",
+            "ru": "Начинающий"
           }
         },
         {
@@ -2569,19 +3153,25 @@
           "baslik": {
             "tr": "Çocuk gelişim",
             "en": "Kids improver",
-            "ar": "تطوّر الأطفال"
+            "ar": "تطوّر الأطفال",
+            "de": "Kindliche Entwicklung",
+            "ru": "Развитие детей"
           },
           "metin": {
             "tr": "Kulvar 3 · Tolga Sezer",
             "en": "Lane 3 · Tolga Sezer",
-            "ar": "المسار 3 · Tolga Sezer"
+            "ar": "المسار 3 · Tolga Sezer",
+            "de": "Bahn 3 · Tolga Sezer",
+            "ru": "Дорожка 3 · Толга Сезер"
           },
           "gun": 7,
           "saat": "10:00",
           "seviye": {
             "tr": "Gelişim",
             "en": "Improver",
-            "ar": "متوسط"
+            "ar": "متوسط",
+            "de": "Entwicklung",
+            "ru": "Развитие"
           }
         },
         {
@@ -2589,19 +3179,25 @@
           "baslik": {
             "tr": "Yetişkin teknik",
             "en": "Adult technique",
-            "ar": "تقنيات الكبار"
+            "ar": "تقنيات الكبار",
+            "de": "Erwachsenentechnik",
+            "ru": "Техника для взрослых"
           },
           "metin": {
             "tr": "Kulvar 5 · Ece Arman",
             "en": "Lane 5 · Ece Arman",
-            "ar": "المسار 5 · Ece Arman"
+            "ar": "المسار 5 · Ece Arman",
+            "de": "Bahn 5 · Ece Arman",
+            "ru": "Дорожка 5 · Ece Arman"
           },
           "gun": 7,
           "saat": "11:00",
           "seviye": {
             "tr": "Yetişkin",
             "en": "Adult",
-            "ar": "الكبار"
+            "ar": "الكبار",
+            "de": "Erwachsene",
+            "ru": "Взрослые"
           }
         }
       ],
@@ -2647,19 +3243,25 @@
         "hakkinda": {
           "tr": "Muratpaşa’da altı kulvarlı kapalı havuzda yüzme dersleri. Her seansta havuz başında sertifikalı cankurtaran bulunur.",
           "en": "Swimming lessons in a six-lane indoor pool in Muratpasa. A certified lifeguard is poolside at every session.",
-          "ar": "دروس سباحة في مسبح مغلق من ستة مسارات في موراتباشا. يوجد منقذ معتمد على حافة المسبح في كل حصة."
+          "ar": "دروس سباحة في مسبح مغلق من ستة مسارات في موراتباشا. يوجد منقذ معتمد على حافة المسبح في كل حصة.",
+          "de": "Schwimmunterricht im Hallenbad mit sechs Bahnen in Muratpaşa. Bei jeder Einheit ist ein zertifizierter Rettungsschwimmer am Beckenrand.",
+          "ru": "Уроки плавания в крытом бассейне с шестью дорожками в Muratpaşa. На каждом сеансе у бассейна дежурит сертифицированный спасатель."
         },
         "tel": "+90 242 095 61 61",
         "eposta": "kayit@pruvakulvar.example",
         "adres": {
           "tr": "Lara Caddesi No: 210, Muratpaşa, Antalya (kurgusal adres)",
           "en": "210 Lara Avenue, Muratpasa, Antalya (fictional address)",
-          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)"
+          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)",
+          "de": "Lara Caddesi No: 210, Muratpaşa, Antalya (fiktive Adresse)",
+          "ru": "Lara Caddesi No: 210, Муратпаша, Анталья (вымышленный адрес)"
         },
         "cta_ad": {
           "tr": "Seans al",
           "en": "Book a session",
-          "ar": "احجز حصة"
+          "ar": "احجز حصة",
+          "de": "Sitzung buchen",
+          "ru": "Записаться на сеанс"
         },
         "cta_url": "teklif-al",
         "rightsText": "",
@@ -2683,12 +3285,16 @@
         "about": {
           "tr": "Pruva Kulvar demo temadır; içerik, sayılar ve fiyatlar kurgusaldır, görseller temsilîdir.",
           "en": "Pruva Kulvar is a demo theme; content, figures and prices are fictional and images are representative.",
-          "ar": "برووا كولفار قالب تجريبي؛ المحتوى والأرقام والأسعار افتراضية والصور تمثيلية."
+          "ar": "برووا كولفار قالب تجريبي؛ المحتوى والأرقام والأسعار افتراضية والصور تمثيلية.",
+          "de": "Pruva Kulvar ist ein Demo-Theme; Inhalt, Zahlen und Preise sind fiktiv, die Bilder sind symbolisch.",
+          "ru": "Pruva Kulvar — демонстрационная тема; содержимое, цифры и цены вымышленные, изображения условные."
         },
         "address": {
           "tr": "Lara Caddesi No: 210, Muratpaşa, Antalya (kurgusal adres)",
           "en": "210 Lara Avenue, Muratpasa, Antalya (fictional address)",
-          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)"
+          "ar": "شارع لارا رقم 210، موراتباشا، أنطاليا (عنوان افتراضي)",
+          "de": "Lara Caddesi No: 210, Muratpaşa, Antalya (fiktive Adresse)",
+          "ru": "Lara Caddesi No: 210, Муратпаша, Анталья (вымышленный адрес)"
         },
         "phone": "+90 242 095 61 61",
         "email": "kayit@pruvakulvar.example",
@@ -2698,7 +3304,9 @@
             "name": {
               "tr": "KVKK",
               "en": "Privacy (KVKK)",
-              "ar": "حماية البيانات"
+              "ar": "حماية البيانات",
+              "de": "Datenschutz (KVKK)",
+              "ru": "Закон о защите данных (KVKK)"
             },
             "href": "kisiselveriler"
           },
@@ -2706,7 +3314,9 @@
             "name": {
               "tr": "Gizlilik",
               "en": "Privacy policy",
-              "ar": "سياسة الخصوصية"
+              "ar": "سياسة الخصوصية",
+              "de": "Datenschutz",
+              "ru": "Конфиденциальность"
             },
             "href": "gizlilikpolitikasi"
           },
@@ -2714,7 +3324,9 @@
             "name": {
               "tr": "Yasal uyarı",
               "en": "Legal notice",
-              "ar": "إشعار قانوني"
+              "ar": "إشعار قانوني",
+              "de": "Rechtlicher Hinweis",
+              "ru": "Правовое уведомление"
             },
             "href": "yasaluyari"
           }
@@ -2722,17 +3334,23 @@
         "nlTitle": {
           "tr": "Haberdar olun",
           "en": "Stay informed",
-          "ar": "ابقَ على اطلاع"
+          "ar": "ابقَ على اطلاع",
+          "de": "Bleiben Sie informiert",
+          "ru": "Будьте в курсе"
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
           "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
-          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
+          "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
+          "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
         },
         "nlKvkk": {
           "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
           "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
-          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت.",
+          "de": "Ihre E-Mail-Adresse wird nur für den Versand von Ankündigungen verwendet; Sie können sich jederzeit abmelden.",
+          "ru": "Ваш e-mail используется только для рассылки объявлений; вы можете отписаться в любой момент."
         },
         "services": [],
         "hours": [
@@ -2740,7 +3358,9 @@
             "days": {
               "tr": "Pazartesi – Cuma",
               "en": "Monday – Friday",
-              "ar": "الاثنين – الجمعة"
+              "ar": "الاثنين – الجمعة",
+              "de": "Montag – Freitag",
+              "ru": "Понедельник – пятница"
             },
             "time": "07:00 – 21:30"
           },
@@ -2748,7 +3368,9 @@
             "days": {
               "tr": "Cumartesi",
               "en": "Saturday",
-              "ar": "السبت"
+              "ar": "السبت",
+              "de": "Samstag",
+              "ru": "Суббота"
             },
             "time": "08:00 – 20:00"
           },
@@ -2756,7 +3378,9 @@
             "days": {
               "tr": "Pazar",
               "en": "Sunday",
-              "ar": "الأحد"
+              "ar": "الأحد",
+              "de": "Sonntag",
+              "ru": "Воскресенье"
             },
             "time": "09:00 – 14:00"
           }
@@ -2809,17 +3433,23 @@
         "ust": {
           "tr": "Seviye merdiveni",
           "en": "Level ladder",
-          "ar": "سلّم المستويات"
+          "ar": "سلّم المستويات",
+          "de": "Stufenleiter",
+          "ru": "Лестница уровней"
         },
         "baslik": {
           "tr": "Su alıştırmadan dört stile beş basamak",
           "en": "Five steps from water confidence to four strokes",
-          "ar": "خمس درجات من التأقلم مع الماء إلى الأساليب الأربعة"
+          "ar": "خمس درجات من التأقلم مع الماء إلى الأساليب الأربعة",
+          "de": "Fünf Schritte von der Wassergewöhnung zu vier Stilen",
+          "ru": "Пять шагов от уверенности в воде к четырём стилям"
         },
         "metin": {
           "tr": "Basamak süreleri ortalamadır; her yüzücü kendi hızında ilerler, geçişi eğitmen değerlendirir.",
           "en": "Step lengths are averages; every swimmer moves at their own pace and the coach decides when to move up.",
-          "ar": "مدد الدرجات متوسطة؛ يتقدم كل سبّاح بسرعته، ويقرّر المدرب موعد الانتقال."
+          "ar": "مدد الدرجات متوسطة؛ يتقدم كل سبّاح بسرعته، ويقرّر المدرب موعد الانتقال.",
+          "de": "Die Stufendauern sind Durchschnittswerte; jeder Schwimmer bewegt sich in seinem eigenen Tempo, der Trainer entscheidet über den Wechsel.",
+          "ru": "Длительность этапов — средние значения; каждый пловец движется в своем темпе, тренер решает о переходе."
         },
         "bg": "var(--mx-site-text, #111318)",
         "text": "var(--mx-site-bg, #ffffff)",
@@ -2836,7 +3466,9 @@
         "adimEtiket": {
           "tr": "Basamak {n}",
           "en": "Step {n}",
-          "ar": "الدرجة {n}"
+          "ar": "الدرجة {n}",
+          "de": "Schritt {n}",
+          "ru": "Шаг {n}"
         }
       },
       "data": [
@@ -2844,90 +3476,120 @@
           "baslik": {
             "tr": "Su alıştırma",
             "en": "Water confidence",
-            "ar": "التأقلم مع الماء"
+            "ar": "التأقلم مع الماء",
+            "de": "Wassersicherheit",
+            "ru": "Уверенность в воде"
           },
           "metin": {
             "tr": "Suda rahat durma, nefes verme, kenara tutunma.",
             "en": "Feeling at ease in water, breathing out, holding the edge.",
-            "ar": "الراحة في الماء والزفير والتمسك بالحافة."
+            "ar": "الراحة في الماء والزفير والتمسك بالحافة.",
+            "de": "Sich im Wasser wohlfühlen, ausatmen, sich am Rand festhalten.",
+            "ru": "Чувствовать себя комфортно в воде, выдох, держаться за край."
           },
           "ikon": "child_care",
           "sure": {
             "tr": "8 seans",
             "en": "8 sessions",
-            "ar": "8 حصص"
+            "ar": "8 حصص",
+            "de": "8 Sitzungen",
+            "ru": "8 сеансов"
           }
         },
         {
           "baslik": {
             "tr": "Süzülme",
             "en": "Gliding",
-            "ar": "الانزلاق"
+            "ar": "الانزلاق",
+            "de": "Abtropfen",
+            "ru": "Стекание"
           },
           "metin": {
             "tr": "Yüzüstü ve sırtüstü süzülme, ayak vuruşu.",
             "en": "Front and back glides, leg kicks.",
-            "ar": "الانزلاق على البطن والظهر وضربات الأرجل."
+            "ar": "الانزلاق على البطن والظهر وضربات الأرجل.",
+            "de": "Gleiten auf Bauch- und Rückenlage, Beinschläge.",
+            "ru": "Скольжение на животе и спине, удары ногами."
           },
           "ikon": "waves",
           "sure": {
             "tr": "8 seans",
             "en": "8 sessions",
-            "ar": "8 حصص"
+            "ar": "8 حصص",
+            "de": "8 Sitzungen",
+            "ru": "8 сеансов"
           }
         },
         {
           "baslik": {
             "tr": "Serbest temel",
             "en": "Front crawl basics",
-            "ar": "أساسيات الحرة"
+            "ar": "أساسيات الحرة",
+            "de": "Grundlagen des Brustschwimmens",
+            "ru": "Основы вольного стиля"
           },
           "metin": {
             "tr": "Kol çekişi ve yana nefes; 25 metre.",
             "en": "Arm pull and side breathing; 25 metres.",
-            "ar": "سحب الذراع والتنفس الجانبي؛ 25 مترًا."
+            "ar": "سحب الذراع والتنفس الجانبي؛ 25 مترًا.",
+            "de": "Armzug und seitliches Atmen; 25 Meter.",
+            "ru": "Гребок руками и боковое дыхание; 25 метров."
           },
           "ikon": "pool",
           "sure": {
             "tr": "12 seans",
             "en": "12 sessions",
-            "ar": "12 حصة"
+            "ar": "12 حصة",
+            "de": "12 Sitzungen",
+            "ru": "12 сессий"
           }
         },
         {
           "baslik": {
             "tr": "Dört stil",
             "en": "Four strokes",
-            "ar": "الأساليب الأربعة"
+            "ar": "الأساليب الأربعة",
+            "de": "Vier Stile",
+            "ru": "Четыре стиля"
           },
           "metin": {
             "tr": "Sırtüstü, kurbağalama ve kelebek tanışması.",
             "en": "Backstroke, breaststroke and an introduction to butterfly.",
-            "ar": "الظهر والصدر ومقدمة في الفراشة."
+            "ar": "الظهر والصدر ومقدمة في الفراشة.",
+            "de": "Einführung in Rückenschwimmen, Brust und Schmetterling.",
+            "ru": "Знакомство с плаванием на спине, брассом и баттерфляем."
           },
           "ikon": "sprint",
           "sure": {
             "tr": "16 seans",
             "en": "16 sessions",
-            "ar": "16 حصة"
+            "ar": "16 حصة",
+            "de": "16 Sitzungen",
+            "ru": "16 сеансов"
           }
         },
         {
           "baslik": {
             "tr": "Kondisyon grubu",
             "en": "Fitness group",
-            "ar": "مجموعة اللياقة"
+            "ar": "مجموعة اللياقة",
+            "de": "Fitnessgruppe",
+            "ru": "Группа фитнеса"
           },
           "metin": {
             "tr": "Mesafe ve tempo çalışması; isteğe bağlı.",
             "en": "Distance and pace work; optional.",
-            "ar": "تمارين المسافة والإيقاع؛ اختيارية."
+            "ar": "تمارين المسافة والإيقاع؛ اختيارية.",
+            "de": "Distanz- und Temposchulung; optional.",
+            "ru": "Работа над дистанцией и темпом; по желанию."
           },
           "ikon": "emoji_events",
           "sure": {
             "tr": "Sürekli",
             "en": "Ongoing",
-            "ar": "مستمر"
+            "ar": "مستمر",
+            "de": "Laufend",
+            "ru": "Постоянно"
           }
         }
       ],
@@ -2973,17 +3635,23 @@
         "ust": {
           "tr": "Seans ve abonelik",
           "en": "Sessions and membership",
-          "ar": "الحصص والاشتراك"
+          "ar": "الحصص والاشتراك",
+          "de": "Sitzung und Abonnement",
+          "ru": "Сеанс и абонемент"
         },
         "baslik": {
           "tr": "Biletinizi seçin",
           "en": "Pick your ticket",
-          "ar": "اختر تذكرتك"
+          "ar": "اختر تذكرتك",
+          "de": "Wählen Sie Ihr Ticket",
+          "ru": "Выберите свой билет"
         },
         "metin": {
           "tr": "Fiyatlar KDV dahil ve kurgusaldır. Tek seans biletinde adet seçebilirsiniz; kaçırılan ders 24 saat önce haber verilirse telafi edilir. Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
           "en": "Prices include VAT and are fictional. You can choose a quantity on the single-session ticket; a missed lesson is made up if you tell us 24 hours ahead. If you have a chronic condition, consult your doctor before starting lessons.",
-          "ar": "الأسعار شاملة الضريبة وافتراضية. يمكنك اختيار العدد في تذكرة الحصة الواحدة، ويُعوَّض الدرس الفائت إذا أُبلغنا قبل 24 ساعة. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس."
+          "ar": "الأسعار شاملة الضريبة وافتراضية. يمكنك اختيار العدد في تذكرة الحصة الواحدة، ويُعوَّض الدرس الفائت إذا أُبلغنا قبل 24 ساعة. إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الدروس.",
+          "de": "Preise inkl. MwSt. und fiktiv. Bei der Einzelstundenticket können Sie die Menge wählen; eine verpasste Stunde wird nachgeholt, wenn Sie 24 Stunden vorher Bescheid geben. Bei chronischen Beschwerden konsultieren Sie Ihren Arzt, bevor Sie mit den Stunden beginnen.",
+          "ru": "Цены включают НДС и являются фиктивными. В билете на один сеанс можно выбрать количество; пропущенный урок компенсируется, если вы сообщите за 24 часа. При хронических заболеваниях проконсультируйтесь с врачом перед началом занятий."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
@@ -3004,7 +3672,9 @@
           "ad": {
             "tr": "Tek seans",
             "en": "Single session",
-            "ar": "حصة واحدة"
+            "ar": "حصة واحدة",
+            "de": "Einzelsitzung",
+            "ru": "Одиночный сеанс"
           },
           "ikon": "confirmation_number",
           "fiyat": "₺450",
@@ -3012,29 +3682,39 @@
           "donem": {
             "tr": "/ seans",
             "en": "/ session",
-            "ar": "/ حصة"
+            "ar": "/ حصة",
+            "de": "/ session",
+            "ru": "/ session"
           },
           "not": {
             "tr": "Deneme ya da ara seans için.",
             "en": "For a trial or an extra session.",
-            "ar": "لحصة تجريبية أو إضافية."
+            "ar": "لحصة تجريبية أو إضافية.",
+            "de": "Für eine Probestunde oder Zwischenbehandlung.",
+            "ru": "Для пробного или промежуточного сеанса."
           },
           "ozellikler": [
             {
               "tr": "Grup dersi, 45–50 dk",
               "en": "Group lesson, 45–50 min",
-              "ar": "درس جماعي 45–50 دقيقة"
+              "ar": "درس جماعي 45–50 دقيقة",
+              "de": "Gruppenunterricht, 45–50 Min.",
+              "ru": "Групповой урок, 45–50 мин"
             },
             {
               "tr": "Bone ve havlu sizden",
               "en": "Bring your cap and towel",
-              "ar": "أحضر القبعة والمنشفة"
+              "ar": "أحضر القبعة والمنشفة",
+              "de": "Kappe und Handtuch bringen Sie bitte mit",
+              "ru": "Принесите свою кепку и полотенце"
             }
           ],
           "cta": {
             "tr": "Seans al",
             "en": "Book a session",
-            "ar": "احجز حصة"
+            "ar": "احجز حصة",
+            "de": "Sitzung buchen",
+            "ru": "Записаться на сеанс"
           },
           "url": "iletisim"
         },
@@ -3042,47 +3722,63 @@
           "ad": {
             "tr": "8 seanslık kart",
             "en": "8-session card",
-            "ar": "بطاقة 8 حصص"
+            "ar": "بطاقة 8 حصص",
+            "de": "Karte für 8 Sitzungen",
+            "ru": "Карта на 8 сеансов"
           },
           "ikon": "style",
           "fiyat": "₺3.200",
           "donem": {
             "tr": "/ 4 hafta",
             "en": "/ 4 weeks",
-            "ar": "/ 4 أسابيع"
+            "ar": "/ 4 أسابيع",
+            "de": "/ 4 weeks",
+            "ru": "/ 4 weeks"
           },
           "not": {
             "tr": "Haftada iki ders.",
             "en": "Two lessons a week.",
-            "ar": "درسان في الأسبوع."
+            "ar": "درسان في الأسبوع.",
+            "de": "Zwei Stunden pro Woche.",
+            "ru": "Два занятия в неделю."
           },
           "vurgu": true,
           "rozet": {
             "tr": "Başlangıç için",
             "en": "For beginners",
-            "ar": "للمبتدئين"
+            "ar": "للمبتدئين",
+            "de": "Für den Einstieg",
+            "ru": "Для начала"
           },
           "ozellikler": [
             {
               "tr": "Seviye notu",
               "en": "Level note",
-              "ar": "ملاحظة المستوى"
+              "ar": "ملاحظة المستوى",
+              "de": "Stufenhinweis",
+              "ru": "Заметка об уровне"
             },
             {
               "tr": "1 telafi hakkı",
               "en": "1 make-up lesson",
-              "ar": "حصة تعويض واحدة"
+              "ar": "حصة تعويض واحدة",
+              "de": "1 Kompensationsstunde",
+              "ru": "1 компенсационный урок"
             },
             {
               "tr": "Bone hediye",
               "en": "Free cap",
-              "ar": "قبعة هدية"
+              "ar": "قبعة هدية",
+              "de": "Gratis-Kappe",
+              "ru": "Бесплатная кепка"
             }
           ],
           "cta": {
             "tr": "Seans al",
             "en": "Book a session",
-            "ar": "احجز حصة"
+            "ar": "احجز حصة",
+            "de": "Sitzung buchen",
+            "ru": "Записаться на сеанс"
           },
           "url": "iletisim"
         },
@@ -3090,41 +3786,55 @@
           "ad": {
             "tr": "Aylık abonelik",
             "en": "Monthly membership",
-            "ar": "اشتراك شهري"
+            "ar": "اشتراك شهري",
+            "de": "Monatsabo",
+            "ru": "Месячная подписка"
           },
           "ikon": "card_membership",
           "fiyat": "₺4.900",
           "donem": {
             "tr": "/ ay",
             "en": "/ month",
-            "ar": "/ شهر"
+            "ar": "/ شهر",
+            "de": "/ month",
+            "ru": "/ month"
           },
           "not": {
             "tr": "Haftada üç ders ve serbest kulvar.",
             "en": "Three lessons a week plus open lane time.",
-            "ar": "ثلاثة دروس أسبوعيًا ووقت مسار حر."
+            "ar": "ثلاثة دروس أسبوعيًا ووقت مسار حر.",
+            "de": "Drei Lektionen pro Woche plus freie Bahn.",
+            "ru": "Три занятия в неделю плюс свободная дорожка."
           },
           "ozellikler": [
             {
               "tr": "Serbest kulvar saatleri",
               "en": "Open lane hours",
-              "ar": "ساعات المسار الحر"
+              "ar": "ساعات المسار الحر",
+              "de": "Freie Bahnenzeiten",
+              "ru": "Часы свободных дорожек"
             },
             {
               "tr": "2 telafi hakkı",
               "en": "2 make-up lessons",
-              "ar": "حصتا تعويض"
+              "ar": "حصتا تعويض",
+              "de": "2 Nachholtermine",
+              "ru": "2 занятия для отработки"
             },
             {
               "tr": "Dolap",
               "en": "Locker",
-              "ar": "خزانة"
+              "ar": "خزانة",
+              "de": "Aufbewahrung",
+              "ru": "Хранение"
             }
           ],
           "cta": {
             "tr": "Seans al",
             "en": "Book a session",
-            "ar": "احجز حصة"
+            "ar": "احجز حصة",
+            "de": "Sitzung buchen",
+            "ru": "Записаться на сеанс"
           },
           "url": "iletisim"
         },
@@ -3132,36 +3842,48 @@
           "ad": {
             "tr": "Özel ders",
             "en": "Private lesson",
-            "ar": "درس خاص"
+            "ar": "درس خاص",
+            "de": "Privatunterricht",
+            "ru": "Частные уроки"
           },
           "ikon": "person",
           "fiyat": "₺1.100",
           "donem": {
             "tr": "/ seans",
             "en": "/ session",
-            "ar": "/ حصة"
+            "ar": "/ حصة",
+            "de": "/ session",
+            "ru": "/ session"
           },
           "not": {
             "tr": "Bire bir, 40 dk.",
             "en": "One-to-one, 40 min.",
-            "ar": "فردي، 40 دقيقة."
+            "ar": "فردي، 40 دقيقة.",
+            "de": "Einzeltraining, 40 Min.",
+            "ru": "Индивидуально, 40 мин."
           },
           "ozellikler": [
             {
               "tr": "Saat seçimi esnek",
               "en": "Flexible time",
-              "ar": "وقت مرن"
+              "ar": "وقت مرن",
+              "de": "Flexible Zeitwahl",
+              "ru": "Гибкий выбор времени"
             },
             {
               "tr": "Kulvar ayrılır",
               "en": "A reserved lane",
-              "ar": "مسار محجوز"
+              "ar": "مسار محجوز",
+              "de": "Reservierte Spur",
+              "ru": "Выделенная полоса"
             }
           ],
           "cta": {
             "tr": "Seans al",
             "en": "Book a session",
-            "ar": "احجز حصة"
+            "ar": "احجز حصة",
+            "de": "Sitzung buchen",
+            "ru": "Записаться на сеанс"
           },
           "url": "iletisim"
         }

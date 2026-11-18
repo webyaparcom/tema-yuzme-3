@@ -3,17 +3,23 @@
   "name": {
     "tr": "Ücretler",
     "en": "Fees",
-    "ar": "الرسوم"
+    "ar": "الرسوم",
+    "de": "Preise",
+    "ru": "Цены"
   },
   "description": {
     "tr": "Tek seans, kart ve abonelik biletleri; fiyatlar kurgusal.",
     "en": "Single-session, card and membership tickets; prices are fictional.",
-    "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية."
+    "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية.",
+    "de": "Einzel-, Karten- und Abonnementtickets; Preise sind fiktiv.",
+    "ru": "Одноразовые, карточные и подписочные билеты; цены фиктивны."
   },
   "keyword": {
     "tr": "fiyat, abonelik",
     "en": "price, membership",
-    "ar": "سعر، اشتراك"
+    "ar": "سعر، اشتراك",
+    "de": "Preis, Abonnement",
+    "ru": "цена, абонемент"
   },
   "path": "teklif-al",
   "icon": "confirmation_number",
@@ -33,7 +39,9 @@
   "title": {
     "tr": "Ücretler",
     "en": "Fees",
-    "ar": "الرسوم"
+    "ar": "الرسوم",
+    "de": "Preise",
+    "ru": "Цены"
   },
   "date": "2026-11-16T20:30:14.492Z",
   "update": "2026-11-16T20:30:14.498Z"

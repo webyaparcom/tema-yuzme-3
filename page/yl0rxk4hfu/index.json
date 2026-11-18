@@ -3,17 +3,23 @@
   "name": {
     "tr": "Program",
     "en": "Timetable",
-    "ar": "الجدول"
+    "ar": "الجدول",
+    "de": "Programm",
+    "ru": "Расписание"
   },
   "description": {
     "tr": "Gün × saat ders tablosu ve seviye merdiveni.",
     "en": "Day-by-time timetable and level ladder.",
-    "ar": "جدول الأيام والساعات وسلّم المستويات."
+    "ar": "جدول الأيام والساعات وسلّم المستويات.",
+    "de": "Stundenplan nach Tagen und Uhrzeiten sowie Stufensystem.",
+    "ru": "Расписание занятий по дням и временим и уровневая шкала."
   },
   "keyword": {
     "tr": "ders programı",
     "en": "timetable",
-    "ar": "جدول الدروس"
+    "ar": "جدول الدروس",
+    "de": "Stundenplan",
+    "ru": "расписание занятий"
   },
   "path": "hizmetler",
   "icon": "calendar_month",
@@ -33,7 +39,9 @@
   "title": {
     "tr": "Program",
     "en": "Timetable",
-    "ar": "الجدول"
+    "ar": "الجدول",
+    "de": "Programm",
+    "ru": "Расписание"
   },
   "date": "2026-11-16T20:30:14.477Z",
   "update": "2026-11-16T20:30:14.483Z"
