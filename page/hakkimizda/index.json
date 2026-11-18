@@ -2,7 +2,9 @@
   "name": {
     "tr": "Kulüp",
     "en": "Club",
-    "ar": "النادي"
+    "ar": "النادي",
+    "de": "Club",
+    "ru": "Клуб"
   },
   "status": "play",
   "category": "",
@@ -24,7 +26,9 @@
   "description": {
     "tr": "Kulvar kuralları ve eğitmenler (kurgusal).",
     "en": "Lane rules and coaches (fictional).",
-    "ar": "قواعد المسار والمدربون (افتراضي)."
+    "ar": "قواعد المسار والمدربون (افتراضي).",
+    "de": "Bahnregeln und Trainer (fiktiv).",
+    "ru": "Правила дорожек и тренеры (вымышленно)."
   },
   "spot": {
     "tr": "",
@@ -35,12 +39,16 @@
   "title": {
     "tr": "Kulüp",
     "en": "Club",
-    "ar": "النادي"
+    "ar": "النادي",
+    "de": "Club",
+    "ru": "Клуб"
   },
   "keyword": {
     "tr": "hakkımızda",
     "en": "about",
-    "ar": "من نحن"
+    "ar": "من نحن",
+    "de": "Über uns",
+    "ru": "О нас"
   },
   "text": {},
   "update": "2026-11-16T20:30:14.489Z",

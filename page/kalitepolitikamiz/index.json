@@ -3,17 +3,23 @@
   "name": {
     "tr": "Kalite Politikamız",
     "en": "Quality Policy",
-    "ar": "سياسة الجودة"
+    "ar": "سياسة الجودة",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "description": {
     "tr": "Kalite politikamız",
     "en": "Our quality policy",
-    "ar": "سياسة الجودة لدينا"
+    "ar": "سياسة الجودة لدينا",
+    "de": "Unsere Qualitätspolitik",
+    "ru": "Наша политика качества"
   },
   "keyword": {
     "tr": "Kalite Politikamız",
     "en": "quality policy, quality, continuous improvement",
-    "ar": "سياسة الجودة, الجودة, التحسين المستمر"
+    "ar": "سياسة الجودة, الجودة, التحسين المستمر",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "path": "kalitepolitikamiz",
   "icon": "verified",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Kalite Politikamız</h2>\n<p>Her seansta cankurtaran, grupta en çok sekiz kişi, günlük su ölçümü ve dönem sonu yazılı seviye notu.</p>",
     "en": "<h2>Our quality policy</h2>\n<p>A lifeguard at every session, at most eight per group, daily water testing and a written level note at the end of each term.</p>",
-    "ar": "<h2>سياسة الجودة لدينا</h2>\n<p>منقذ في كل حصة، وثمانية أشخاص كحد أقصى في المجموعة، وفحص يومي للماء، وملاحظة مستوى مكتوبة في نهاية كل فصل.</p>"
+    "ar": "<h2>سياسة الجودة لدينا</h2>\n<p>منقذ في كل حصة، وثمانية أشخاص كحد أقصى في المجموعة، وفحص يومي للماء، وملاحظة مستوى مكتوبة في نهاية كل فصل.</p>",
+    "de": "<h2>Unsere Qualitätspolitik</h2>\n<p>Rettungsschwimmer bei jeder Stunde, höchstens acht Personen pro Gruppe, tägliche Wassermessung und eine schriftliche Niveaubewertung am Ende des Semesters.</p>",
+    "ru": "<h2>Наша политика качества</h2>\n<p>Спасатель на каждом занятии, в группе не более восьми человек, ежедневный контроль воды и письменная оценка уровня в конце семестра.</p>"
   },
   "title": {
     "tr": "Kalite Politikamız",
     "en": "Quality Policy",
-    "ar": "سياسة الجودة"
+    "ar": "سياسة الجودة",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "date": "2026-11-16T20:30:14.322Z",
   "update": "2026-11-16T20:30:14.514Z",

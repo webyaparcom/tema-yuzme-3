@@ -5,12 +5,16 @@
       "name": {
         "tr": "Program",
         "en": "Timetable",
-        "ar": "الجدول"
+        "ar": "الجدول",
+        "de": "Programm",
+        "ru": "Расписание"
       },
       "description": {
         "tr": "Gün × saat ders tablosu ve seviye merdiveni.",
         "en": "Day-by-time timetable and level ladder.",
-        "ar": "جدول الأيام والساعات وسلّم المستويات."
+        "ar": "جدول الأيام والساعات وسلّم المستويات.",
+        "de": "Stundenplan nach Tagen und Uhrzeiten sowie Stufensystem.",
+        "ru": "Расписание занятий по дням и временим и уровневая шкала."
       },
       "path": "hizmetler",
       "icon": "calendar_month",
@@ -30,7 +34,9 @@
       "name": {
         "tr": "Kulüp",
         "en": "Club",
-        "ar": "النادي"
+        "ar": "النادي",
+        "de": "Club",
+        "ru": "Клуб"
       },
       "status": "play",
       "id": "hakkimizda",
@@ -52,7 +58,9 @@
       "description": {
         "tr": "Kulvar kuralları ve eğitmenler (kurgusal).",
         "en": "Lane rules and coaches (fictional).",
-        "ar": "قواعد المسار والمدربون (افتراضي)."
+        "ar": "قواعد المسار والمدربون (افتراضي).",
+        "de": "Bahnregeln und Trainer (fiktiv).",
+        "ru": "Правила дорожек и тренеры (вымышленно)."
       }
     },
     {
@@ -60,12 +68,16 @@
       "name": {
         "tr": "Ücretler",
         "en": "Fees",
-        "ar": "الرسوم"
+        "ar": "الرسوم",
+        "de": "Preise",
+        "ru": "Цены"
       },
       "description": {
         "tr": "Tek seans, kart ve abonelik biletleri; fiyatlar kurgusal.",
         "en": "Single-session, card and membership tickets; prices are fictional.",
-        "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية."
+        "ar": "تذاكر الحصة الواحدة والبطاقة والاشتراك؛ الأسعار افتراضية.",
+        "de": "Einzel-, Karten- und Abonnementtickets; Preise sind fiktiv.",
+        "ru": "Одноразовые, карточные и подписочные билеты; цены фиктивны."
       },
       "path": "teklif-al",
       "icon": "confirmation_number",
@@ -85,7 +97,9 @@
       "name": {
         "tr": "İletişim",
         "en": "Contact",
-        "ar": "اتصل بنا"
+        "ar": "اتصل بنا",
+        "de": "Kontakt",
+        "ru": "Контакты"
       },
       "status": "play",
       "id": "iletisim",
@@ -106,7 +120,9 @@
       "description": {
         "tr": "Adres, telefon ve çalışma saatleri.",
         "en": "Address, phone and opening hours.",
-        "ar": "العنوان والهاتف وساعات العمل."
+        "ar": "العنوان والهاتف وساعات العمل.",
+        "de": "Adresse, Telefon und Öffnungszeiten.",
+        "ru": "Адрес, телефон и часы работы."
       }
     }
   ],

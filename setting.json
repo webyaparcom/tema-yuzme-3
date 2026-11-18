@@ -4,12 +4,16 @@
   "description": {
     "tr": "Pruva Kulvar: Antalya Muratpaşa’da altı kulvarlı kapalı havuzda çocuk ve yetişkin yüzme dersleri; gün × saat ders tablosu, seviye merdiveni, tek seans ve abonelik biletleri. Demo site; içerik kurgusaldır.",
     "en": "Pruva Kulvar: swimming lessons for children and adults in a six-lane indoor pool in Muratpasa, Antalya; a day-by-time timetable, a level ladder, single-session and membership tickets. Demo site; content is fictional.",
-    "ar": "برووا كولفار: دروس سباحة للأطفال والكبار في مسبح مغلق من ستة مسارات في موراتباشا بأنطاليا؛ جدول أيام وساعات، وسلّم مستويات، وتذاكر حصة واحدة واشتراكات. موقع تجريبي؛ المحتوى افتراضي."
+    "ar": "برووا كولفار: دروس سباحة للأطفال والكبار في مسبح مغلق من ستة مسارات في موراتباشا بأنطاليا؛ جدول أيام وساعات، وسلّم مستويات، وتذاكر حصة واحدة واشتراكات. موقع تجريبي؛ المحتوى افتراضي.",
+    "de": "Pruva Kulvar: Schwimmkurse für Kinder und Erwachsene im sechsspurigen Hallenbad in Muratpaşa, Antalya; Stundenplan nach Tag und Uhrzeit, Niveaustufen, Einzel- und Abo-Tickets. Demo-Seite; Inhalte sind fiktiv.",
+    "ru": "Pruva Kulvar: уроки плавания для детей и взрослых в крытом бассейне с шестью дорожками в Муратпаша, Анталья; расписание по дням и часам, уровни, разовые и абонементные билеты. Демо-сайт; контент вымышленный."
   },
   "keyword": {
     "tr": "yüzme kursu, yüzme dersi, çocuk yüzme, yetişkin yüzme, kulvar, Antalya",
     "en": "swimming course, swimming lessons, kids swimming, adult swimming, lane, Antalya",
-    "ar": "دورة سباحة، دروس سباحة، سباحة الأطفال، سباحة الكبار، مسار، أنطاليا"
+    "ar": "دورة سباحة، دروس سباحة، سباحة الأطفال، سباحة الكبار، مسار، أنطاليا",
+    "de": "Schwimmkurs, Schwimmunterricht, Kinderschwimmen, Erwachsenenschwimmen, Bahn, Antalya",
+    "ru": "курс плавания, уроки плавания, плавание для детей, плавание для взрослых, дорожка, Анталья"
   },
   "category": "Kurumsal",
   "name": "Pruva Kulvar",
@@ -18,15 +22,27 @@
     "tr": true,
     "en": true,
     "ar": true,
-    "de": false,
-    "ru": false,
+    "de": true,
+    "ru": true,
     "es": false,
     "fr": false,
     "it": false,
     "ja": false,
     "zh": false,
     "ko": false,
-    "pt": false
+    "pt": false,
+    "fa": false,
+    "he": false,
+    "ur": false,
+    "nl": false,
+    "pl": false,
+    "uk": false,
+    "az": false,
+    "ka": false,
+    "el": false,
+    "bg": false,
+    "ro": false,
+    "hi": false
   },
   "logo": "logo.png",
   "multi": false,

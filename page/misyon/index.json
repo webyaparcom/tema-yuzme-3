@@ -3,17 +3,23 @@
   "name": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "description": {
     "tr": "Misyonumuz",
     "en": "Our mission",
-    "ar": "مهمتنا"
+    "ar": "مهمتنا",
+    "de": "Unsere Mission",
+    "ru": "Наша миссия"
   },
   "keyword": {
     "tr": "Misyon",
     "en": "mission, our mission, corporate responsibility",
-    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية"
+    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "path": "misyon",
   "icon": "flag",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Misyonumuz</h2>\n<p>Her yaştan yüzücüye, küçük gruplarda ve cankurtaran gözetiminde, ölçülebilir adımlarla yüzmeyi öğretmek.</p>",
     "en": "<h2>Our mission</h2>\n<p>To teach swimmers of every age in small groups, under lifeguard supervision, in measurable steps.</p>",
-    "ar": "<h2>مهمتنا</h2>\n<p>تعليم السباحة لكل الأعمار في مجموعات صغيرة وتحت إشراف منقذ وبخطوات قابلة للقياس.</p>"
+    "ar": "<h2>مهمتنا</h2>\n<p>تعليم السباحة لكل الأعمار في مجموعات صغيرة وتحت إشراف منقذ وبخطوات قابلة للقياس.</p>",
+    "de": "<h2>Unsere Mission</h2>\n<p>Schwimmern jeden Alters in kleinen Gruppen, unter Aufsicht von Rettungsschwimmern und in messbaren Schritten das Schwimmen beizubringen.</p>",
+    "ru": "<h2>Наша миссия</h2>\n<p>Учить плавать пловцов любого возраста в небольших группах, под присмотром спасателей и измеримыми шагами.</p>"
   },
   "title": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "date": "2026-11-16T20:30:14.322Z",
   "update": "2026-11-16T20:30:14.510Z",
